@@ -1,0 +1,8 @@
+- OK · submeter --falha-leitura → 0
+- OK · estado → 0
+- OK · --papel auditor historico → 0
+- OK · Estado final Interrompida
+- OK · Histórico contínuo
+- OK · Eventos datados e atribuídos
+- OK · Escalada antes do plano
+- OK · Exatamente dois timeouts

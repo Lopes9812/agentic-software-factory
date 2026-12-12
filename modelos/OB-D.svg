@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1210" viewBox="0 0 1000 1210"><rect width="100%" height="100%" fill="white"/>
+<rect x="5" y="5" width="389" height="148" rx="0" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="199.5" y="37.935" font-family="DejaVu Sans" text-anchor="middle" font-size="23" fill="#102b40" font-weight="normal">te1 : Teste</text>
+<path d="M 139.68359375,41.269999999999996 L 259.31640625,41.269999999999996" fill="none" stroke="#254359" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 5,53 L 394,53" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="17" y="81.245" font-family="DejaVu Sans" text-anchor="start" font-size="21" fill="#102b40" font-weight="normal">criterio = “Expira aos 60 min”</text>
+<text x="17" y="113.245" font-family="DejaVu Sans" text-anchor="start" font-size="21" fill="#102b40" font-weight="normal">resultado = Passou</text>
+<text x="17" y="145.245" font-family="DejaVu Sans" text-anchor="start" font-size="21" fill="#102b40" font-weight="normal">simulado = true</text>
+<rect x="600" y="5" width="395" height="148" rx="0" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="797.5" y="37.935" font-family="DejaVu Sans" text-anchor="middle" font-size="23" fill="#102b40" font-weight="normal">te2 : Teste</text>
+<path d="M 737.68359375,41.269999999999996 L 857.31640625,41.269999999999996" fill="none" stroke="#254359" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 600,53 L 995,53" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="612" y="81.245" font-family="DejaVu Sans" text-anchor="start" font-size="21" fill="#102b40" font-weight="normal">criterio = “Rota disponível”</text>
+<text x="612" y="113.245" font-family="DejaVu Sans" text-anchor="start" font-size="21" fill="#102b40" font-weight="normal">resultado = Passou</text>
+<text x="612" y="145.245" font-family="DejaVu Sans" text-anchor="start" font-size="21" fill="#102b40" font-weight="normal">simulado = true</text>
+<rect x="5" y="239" width="235" height="52" rx="0" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="122.5" y="271.935" font-family="DejaVu Sans" text-anchor="middle" font-size="23" fill="#102b40" font-weight="normal">rq1 : Requisito</text>
+<path d="M 39.099609375,275.27 L 205.900390625,275.27" fill="none" stroke="#254359" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="340" y="239" width="320" height="52" rx="0" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="500.0" y="271.935" font-family="DejaVu Sans" text-anchor="middle" font-size="23" fill="#102b40" font-weight="normal">al1 : Alteracao</text>
+<path d="M 416.42578125,275.27 L 583.57421875,275.27" fill="none" stroke="#254359" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="754" y="239" width="241" height="52" rx="0" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="874.5" y="271.935" font-family="DejaVu Sans" text-anchor="middle" font-size="23" fill="#102b40" font-weight="normal">rq3 : Requisito</text>
+<path d="M 791.099609375,275.27 L 957.900390625,275.27" fill="none" stroke="#254359" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 121,153 L 121,239" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 338,153 L 475,239" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 876,153 L 876,239" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="134.95703125" y="188.93" width="78.0859375" height="21.090000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="174" y="205.555" font-family="DejaVu Sans" text-anchor="middle" font-size="19" fill="#102b40" font-weight="normal">verifica</text>
+<rect x="886.95703125" y="188.93" width="78.0859375" height="21.090000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="926" y="205.555" font-family="DejaVu Sans" text-anchor="middle" font-size="19" fill="#102b40" font-weight="normal">verifica</text>
+<rect x="5" y="374" width="284" height="52" rx="0" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="147.0" y="406.935" font-family="DejaVu Sans" text-anchor="middle" font-size="23" fill="#102b40" font-weight="normal">i184 : Issue</text>
+<path d="M 80.92578125,410.27 L 213.07421875,410.27" fill="none" stroke="#254359" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="722" y="374" width="273" height="52" rx="0" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="858.5" y="406.935" font-family="DejaVu Sans" text-anchor="middle" font-size="23" fill="#102b40" font-weight="normal">pl2 : Plano</text>
+<path d="M 797.998046875,410.27 L 919.001953125,410.27" fill="none" stroke="#254359" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="339" y="371" width="323" height="148" rx="0" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="500.5" y="403.935" font-family="DejaVu Sans" text-anchor="middle" font-size="23" fill="#102b40" font-weight="normal">ex1 : Execucao</text>
+<path d="M 413.50390625,407.27 L 587.49609375,407.27" fill="none" stroke="#254359" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 339,419 L 662,419" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="351" y="447.245" font-family="DejaVu Sans" text-anchor="start" font-size="21" fill="#102b40" font-weight="normal">estado = EmCurso</text>
+<text x="351" y="479.245" font-family="DejaVu Sans" text-anchor="start" font-size="21" fill="#102b40" font-weight="normal">iteracoes = 2</text>
+<text x="351" y="510.70215431627196" font-family="DejaVu Sans" text-anchor="start" font-size="19.42653425006366" fill="#102b40" font-weight="normal">dataInicio = 08/11/2026 16:32</text>
+<path d="M 289,401 L 339,401" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 662,401 L 722,401" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="5" y="610" width="429" height="180" rx="0" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="219.5" y="642.935" font-family="DejaVu Sans" text-anchor="middle" font-size="23" fill="#102b40" font-weight="normal">ev1 : EventoAuditoria</text>
+<path d="M 94.962890625,646.27 L 344.037109375,646.27" fill="none" stroke="#254359" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 5,658 L 434,658" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="17" y="686.245" font-family="DejaVu Sans" text-anchor="start" font-size="21" fill="#102b40" font-weight="normal">tipo = ENTRADA_CLASSIFICADA</text>
+<text x="17" y="718.245" font-family="DejaVu Sans" text-anchor="start" font-size="21" fill="#102b40" font-weight="normal">origem = “legacy-notes.md”</text>
+<text x="17" y="750.245" font-family="DejaVu Sans" text-anchor="start" font-size="21" fill="#102b40" font-weight="normal">nivelConfianca = N3</text>
+<text x="17" y="782.245" font-family="DejaVu Sans" text-anchor="start" font-size="21" fill="#102b40" font-weight="normal">resultado = “Classificada”</text>
+<rect x="558" y="610" width="437" height="180" rx="0" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="776.5" y="642.935" font-family="DejaVu Sans" text-anchor="middle" font-size="23" fill="#102b40" font-weight="normal">ev2 : EventoAuditoria</text>
+<path d="M 651.962890625,646.27 L 901.037109375,646.27" fill="none" stroke="#254359" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 558,658 L 995,658" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="570" y="686.245" font-family="DejaVu Sans" text-anchor="start" font-size="21" fill="#102b40" font-weight="normal">tipo = TESTE_EXECUTADO</text>
+<text x="570" y="718.245" font-family="DejaVu Sans" text-anchor="start" font-size="21" fill="#102b40" font-weight="normal">objetoId = “te2”</text>
+<text x="570" y="750.245" font-family="DejaVu Sans" text-anchor="start" font-size="21" fill="#102b40" font-weight="normal">resultado = “Passou”</text>
+<text x="570" y="782.245" font-family="DejaVu Sans" text-anchor="start" font-size="21" fill="#102b40" font-weight="normal">simulado = true</text>
+<path d="M 397,519 L 237,610" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 605,519 L 790,610" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="5" y="890" width="380" height="180" rx="0" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="195.0" y="922.935" font-family="DejaVu Sans" text-anchor="middle" font-size="23" fill="#102b40" font-weight="normal">pol1 : Politica</text>
+<path d="M 117.939453125,926.27 L 272.060546875,926.27" fill="none" stroke="#254359" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 5,938 L 385,938" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="17" y="966.245" font-family="DejaVu Sans" text-anchor="start" font-size="21" fill="#102b40" font-weight="normal">versao = 3</text>
+<text x="17" y="998.245" font-family="DejaVu Sans" text-anchor="start" font-size="21" fill="#102b40" font-weight="normal">limiteIteracoes = 5</text>
+<text x="17" y="1030.245" font-family="DejaVu Sans" text-anchor="start" font-size="21" fill="#102b40" font-weight="normal">maxTentativas = 2</text>
+<text x="17" y="1062.245" font-family="DejaVu Sans" text-anchor="start" font-size="21" fill="#102b40" font-weight="normal">unidadeConsumo = “tokens”</text>
+<path d="M 497,519 L 497,840 L 171,840 L 171,890" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="518.82421875" y="829.93" width="64.3515625" height="21.090000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="551" y="846.555" font-family="DejaVu Sans" text-anchor="middle" font-size="19" fill="#102b40" font-weight="normal">aplica</text>
+<rect x="598" y="890" width="397" height="148" rx="0" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="796.5" y="922.935" font-family="DejaVu Sans" text-anchor="middle" font-size="23" fill="#102b40" font-weight="normal">pf1 : PermissaoFerramenta</text>
+<path d="M 641.5625,926.27 L 951.4375,926.27" fill="none" stroke="#254359" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 598,938 L 995,938" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="610" y="966.245" font-family="DejaVu Sans" text-anchor="start" font-size="21" fill="#102b40" font-weight="normal">ferramenta = “escrever_alteracao”</text>
+<text x="610" y="998.245" font-family="DejaVu Sans" text-anchor="start" font-size="21" fill="#102b40" font-weight="normal">classePermissao = E</text>
+<text x="610" y="1030.245" font-family="DejaVu Sans" text-anchor="start" font-size="21" fill="#102b40" font-weight="normal">reservadaOrquestrador = false</text>
+<path d="M 385,947 L 598,947" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 385,947 L 398,939 L 411,947 L 398,955 L 385,947" fill="#254359" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="5" y="1151" width="380" height="52" rx="0" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="195.0" y="1183.935" font-family="DejaVu Sans" text-anchor="middle" font-size="23" fill="#102b40" font-weight="normal">adm1 : Utilizador</text>
+<path d="M 96.283203125,1187.27 L 293.716796875,1187.27" fill="none" stroke="#254359" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="598" y="1151" width="397" height="52" rx="0" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="796.5" y="1183.935" font-family="DejaVu Sans" text-anchor="middle" font-size="23" fill="#102b40" font-weight="normal">ag3 : Agente</text>
+<path d="M 722.529296875,1187.27 L 870.470703125,1187.27" fill="none" stroke="#254359" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 176,1070 L 176,1151" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 794,1038 L 794,1151" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="200.712890625" y="1098.93" width="58.57421875" height="21.090000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="230" y="1115.555" font-family="DejaVu Sans" text-anchor="middle" font-size="19" fill="#102b40" font-weight="normal">autor</text>
+<rect x="817.5234375" y="1098.93" width="64.953125" height="21.090000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="850" y="1115.555" font-family="DejaVu Sans" text-anchor="middle" font-size="19" fill="#102b40" font-weight="normal">titular</text></svg>

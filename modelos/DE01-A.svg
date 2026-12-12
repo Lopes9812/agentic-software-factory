@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1045" viewBox="0 0 1000 1045"><rect width="100%" height="100%" fill="white"/>
+<ellipse cx="182" cy="20" rx="13" ry="13" stroke="#254359" stroke-width="2" fill="#102b40"/>
+<path d="M 182,33 L 182,90" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 187.83619123400896,77.2744795045516 L 182,90 L 176.16380876599106,77.2744795045516 L 187.83619123400896,77.2744795045516" fill="#254359" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="19.5" y="90.0" width="325" height="70" rx="17" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="182" y="132.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">Recebida</text>
+<rect x="19.5" y="315.0" width="325" height="70" rx="17" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="182" y="357.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">EmAnalise</text>
+<rect x="636.0" y="315.0" width="350" height="70" rx="17" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="811" y="357.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">AguardaClarificacao</text>
+<path d="M 182,160 L 182,315" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 187.83619123400896,302.2744795045516 L 182,315 L 176.16380876599106,302.2744795045516" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="219.212890625" y="228.4" width="187.57421875" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="313" y="245.9" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">iniciar / classificar</text>
+<path d="M 345,327 L 636,327" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 623.2744795045517,321.16380876599106 L 636,327 L 623.2744795045517,332.83619123400894" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="402.19921875" y="259.0" width="175.6015625" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="490" y="276.5" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">analisar [lacuna]</text>
+<rect x="429.830078125" y="281.79999999999995" width="120.33984375" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="490" y="299.29999999999995" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">/ perguntar</text>
+<path d="M 636,372 L 345,372" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 357.7255204954484,377.83619123400894 L 345,372 L 357.7255204954484,366.16380876599106" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="395.26171875" y="402.0" width="191.4765625" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="491" y="419.5" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">responder [válida]</text>
+<rect x="441.90625" y="424.79999999999995" width="98.1875" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="491" y="442.29999999999995" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">/ registar</text>
+<path d="M 745,315 L 745,140 L 884,140 L 884,315" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 889.836191234009,302.2744795045516 L 884,315 L 878.163808765991,302.2744795045516" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="726.09375" y="77.0" width="179.8125" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="816" y="94.5" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">after(prazo local)</text>
+<rect x="712.8203125" y="99.80000000000001" width="206.359375" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="816" y="117.30000000000001" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">/ manter suspensão</text>
+<rect x="10.0" y="589.0" width="344" height="70" rx="17" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="182" y="631.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">ProntaParaPlaneamento</text>
+<rect x="636.5" y="589.0" width="349" height="70" rx="17" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="811" y="631.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">AguardaAprovacao</text>
+<path d="M 182,385 L 182,589" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 187.83619123400896,576.2744795045517 L 182,589 L 176.16380876599106,576.2744795045517" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="212.720703125" y="489.0" width="202.55859375" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="314" y="506.5" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">analisar [completa]</text>
+<rect x="237.130859375" y="511.79999999999995" width="153.73828125" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="314" y="529.3" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">/ fixar critérios</text>
+<path d="M 354,606 L 636,606" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 623.2744795045517,600.163808765991 L 636,606 L 623.2744795045517,611.836191234009" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="407.505859375" y="528.0" width="174.98828125" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="495" y="545.5" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">submeter(plano)</text>
+<rect x="424.548828125" y="550.8" width="140.90234375" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="495" y="568.3" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">/ criar pedido</text>
+<path d="M 636,644 L 354,644" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 366.7255204954484,649.836191234009 L 354,644 L 366.7255204954484,638.163808765991" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="389.638671875" y="676.0" width="216.72265625" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="498" y="693.5" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">corrigir [há margem]</text>
+<rect x="424.404296875" y="698.8" width="147.19140625" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="498" y="716.3" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">/ rever versão</text>
+<rect x="636.5" y="865.0" width="349" height="70" rx="17" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="811" y="907.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">EmExecucao</text>
+<rect x="19.5" y="865.0" width="325" height="70" rx="17" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="182" y="907.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">Rejeitada</text>
+<path d="M 811,659 L 811,865" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 816.836191234009,852.2744795045517 L 811,865 L 805.163808765991,852.2744795045517" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="675.373046875" y="731.6" width="277.25390625" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="814" y="749.1" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">aprovar [todas as decisões</text>
+<rect x="688.064453125" y="754.4" width="251.87109375" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="814" y="771.9" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">necessárias são válidas]</text>
+<rect x="773.037109375" y="777.1999999999999" width="81.92578125" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="814" y="794.6999999999999" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">/ iniciar</text>
+<path d="M 679,659 L 679,806 L 182,806 L 182,865" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 187.83619123400896,852.2744795045517 L 182,865 L 176.16380876599106,852.2744795045517" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="346.603515625" y="795.4" width="162.79296875" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="428" y="812.9" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">rejeitar / fechar</text>
+<ellipse cx="182" cy="1017" rx="20" ry="20" stroke="#254359" stroke-width="2" fill="#ffffff"/>
+<ellipse cx="182" cy="1017" rx="12" ry="12" stroke="#254359" stroke-width="2" fill="#102b40"/>
+<path d="M 182,935 L 182,997" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 187.83619123400896,984.2744795045517 L 182,997 L 176.16380876599106,984.2744795045517 L 187.83619123400896,984.2744795045517" fill="#254359" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/></svg>

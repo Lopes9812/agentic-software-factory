@@ -1,0 +1,13 @@
+- OK · submeter → 0
+- OK · responder "1 hora" → 0
+- OK · corrigir --versao 1 --motivo "Verificar limite de expiração" → 0
+- OK · !aprovar --versao 1 → 1
+- OK · aprovar --versao 2 → 0
+- OK · estado → 0
+- OK · --papel auditor historico → 0
+- OK · Estado final EmExecucao
+- OK · Histórico contínuo
+- OK · Eventos datados e atribuídos
+- OK · Clarificação explícita
+- OK · Histórico e tarefa de correção
+- OK · Versão antiga recusada

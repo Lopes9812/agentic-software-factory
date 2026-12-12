@@ -1,0 +1,5 @@
+Prazo indeterminado aceite AguardaAprovacao
+Risco sem decisão de plano aceite AguardaAprovacao ['/reset-password']
+Salto para Sucesso aceite
+Rejeitado ainda obrigatório True
+Alteração sem tarefa sinalizada False

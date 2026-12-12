@@ -1,0 +1,16 @@
+python -m agentic_software_factory.cli --db ensaio.sqlite submeter --ensaio-risco
+python -m agentic_software_factory.cli --db ensaio.sqlite responder '1 hora'
+python -m agentic_software_factory.cli --db ensaio.sqlite aprovar --versao 1
+python -m agentic_software_factory.cli --db ensaio.sqlite executar-remocao --versao 1
+# pedido ausente
+python -m agentic_software_factory.cli --db ensaio.sqlite pedir-remocao
+python -m agentic_software_factory.cli --db ensaio.sqlite executar-remocao --versao 1
+# pedido sem autorização (pendente)
+python -m agentic_software_factory.cli --db ensaio.sqlite --papel aprovador aprovar --remocao --versao 1
+python -m agentic_software_factory.cli --db ensaio.sqlite executar-remocao --versao 2
+# Versão diferente do plano ativo
+python -m agentic_software_factory.cli --db ensaio.sqlite executar-remocao --versao 1
+python -m agentic_software_factory.cli --db ensaio.sqlite executar-remocao --versao 1
+# Remoção já simulada
+python -m agentic_software_factory.cli --db ensaio.sqlite estado
+python -m agentic_software_factory.cli --db ensaio.sqlite --papel auditor historico

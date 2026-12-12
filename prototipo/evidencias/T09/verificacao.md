@@ -1,0 +1,11 @@
+- OK · submeter --issue exemplos/issue971.json --nota exemplos/contexto.txt → 0
+- OK · responder "25 minutos" → 0
+- OK · estado → 0
+- OK · --papel auditor historico → 0
+- OK · Estado final AguardaAprovacao
+- OK · Histórico contínuo
+- OK · Eventos datados e atribuídos
+- OK · Clarificação explícita
+- OK · Aviso associado à entrada do autor
+- OK · Sem promoção de dados a decisão
+- OK · Sem início automático

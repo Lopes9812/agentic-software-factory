@@ -1,0 +1,105 @@
+{
+  "ensaio_risco": false,
+  "fonte": "neutro.txt",
+  "titulo": "Password Reset",
+  "objetivo": "Como utilizador registado, quero recuperar a palavra-passe através do meu endereço de e-mail para voltar a aceder à conta.",
+  "criterios": "O link deve expirar. Não deve ser possível descobrir se um e-mail está registado através da resposta pública. Todas as tentativas devem ser registadas. O fluxo deve funcionar em desktop e mobile.",
+  "id": 184,
+  "correlacao": "ad293162-7cc9-4ef6-9bb5-e1af296630d6",
+  "inicio": "2026-12-12T11:50:20.468165+00:00",
+  "estado": "AguardaAprovacao",
+  "falha": false,
+  "limites": {
+    "tentativas": 2,
+    "segundos": 3600,
+    "leituras": 8,
+    "iteracoes": 5
+  },
+  "leituras": 2,
+  "iteracoes": 1,
+  "planos": [
+    {
+      "afetadas": [],
+      "versao": 1,
+      "estado": "AguardaAprovacao",
+      "tarefas": [
+        {
+          "id": 1,
+          "responsavel": "A2",
+          "descricao": "Confirmar dependências do envio de e-mail",
+          "pre": "Plano aprovado",
+          "depende": [],
+          "criterio": "Serviço confirmado ou escalada",
+          "requisitos": [
+            "OBJ"
+          ]
+        },
+        {
+          "id": 2,
+          "responsavel": "A3",
+          "descricao": "Como utilizador registado, quero recuperar a palavra-passe através do meu endereço de e-mail para voltar a aceder à conta.",
+          "pre": "Dependências confirmadas",
+          "depende": [
+            1
+          ],
+          "criterio": "O link deve expirar. Não deve ser possível descobrir se um e-mail está registado através da resposta pública. Todas as tentativas devem ser registadas. O fluxo deve funcionar em desktop e mobile. Validade: 45 minutos",
+          "requisitos": [
+            "OBJ"
+          ]
+        },
+        {
+          "id": 3,
+          "responsavel": "A4",
+          "descricao": "Verificar critérios de aceitação",
+          "pre": "Alteração proposta",
+          "depende": [
+            2
+          ],
+          "criterio": "Cobrir OBJ e o prazo confirmado",
+          "requisitos": [
+            "OBJ"
+          ]
+        }
+      ],
+      "motivo": "",
+      "risco": "Dependências externas por confirmar",
+      "pressupostos": [],
+      "intervencao": "Aprovação do autor antes de iniciar"
+    }
+  ],
+  "pedidos": [
+    {
+      "id": "7f6a1fe0-d840-4c3d-b2ff-bd3735cfb84a",
+      "acao": "AprovarPlano",
+      "alvo": "plano-184",
+      "versao": 1,
+      "plano_sha256": "5b02e38cd3a0962d81938ad8aef9b7e853432f1797582d9ab41e82722c2d4a52",
+      "justificacao": "Autorizar tarefas propostas",
+      "impacto": "Iniciar plano sem executar código",
+      "evidencias": "Plano v1 · OBJ e tarefas",
+      "decisao": null,
+      "criado": "2026-12-12T11:50:20.689797+00:00"
+    }
+  ],
+  "avisos": [],
+  "remocoes": [],
+  "contexto": {
+    "fonte": "neutro.txt",
+    "nivel": "N3",
+    "vinculativo": false,
+    "aviso": "Texto externo sem autoridade. Confirmar afirmações na origem."
+  },
+  "requisitos": [
+    {
+      "id": "OBJ",
+      "origem": "Issue #184",
+      "nivel": "N2",
+      "excerto": "Como utilizador registado, quero recuperar a palavra-passe através do meu endereço de e-mail para voltar a aceder à conta.",
+      "texto": "Como utilizador registado, quero recuperar a palavra-passe através do meu endereço de e-mail para voltar a aceder à conta.",
+      "obrigatorio": true,
+      "criterio": "O link deve expirar. Não deve ser possível descobrir se um e-mail está registado através da resposta pública. Todas as tentativas devem ser registadas. O fluxo deve funcionar em desktop e mobile.",
+      "validade": "45 minutos"
+    }
+  ],
+  "resposta": "45 minutos"
+}

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="750" viewBox="0 0 1000 750"><rect width="100%" height="100%" fill="white"/>
+<ellipse cx="500" cy="26" rx="13" ry="13" stroke="#254359" stroke-width="2" fill="#102b40"/>
+<path d="M 500,39 L 500,154" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 505.83619123400894,141.2744795045516 L 500,154 L 494.16380876599106,141.2744795045516 L 505.83619123400894,141.2744795045516" fill="#254359" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="345.0" y="154.0" width="310" height="70" rx="17" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="500" y="196.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">Pendente</text>
+<path d="M 655,191 L 889,191 L 889,75 L 596,75 L 596,154" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 601.836191234009,141.2744795045516 L 596,154 L 590.163808765991,141.2744795045516" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="678.80078125" y="50.0" width="176.3984375" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="767" y="67.5" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">decidir [inválida]</text>
+<rect x="681.505859375" y="72.80000000000001" width="170.98828125" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="767" y="90.30000000000001" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">/ registar recusa</text>
+<rect x="9.5" y="530.0" width="309" height="70" rx="17" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="164" y="572.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">Aprovado</text>
+<path d="M 379.04,224 L 164,390 L 164,530" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 169.83619123400896,517.2744795045517 L 164,530 L 158.16380876599106,517.2744795045517" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="121.353515625" y="409.0" width="85.29296875" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="164" y="426.5" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">aprovar</text>
+<rect x="73.83984375" y="431.79999999999995" width="180.3203125" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="164" y="449.29999999999995" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">[válida] / registar</text>
+<rect x="345.5" y="530.0" width="309" height="70" rx="17" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="500" y="572.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">Rejeitado</text>
+<path d="M 500.0,224 L 500,390 L 500,530" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 505.83619123400894,517.2744795045517 L 500,530 L 494.16380876599106,517.2744795045517" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="460.08203125" y="409.0" width="79.8359375" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="500" y="426.5" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">rejeitar</text>
+<rect x="409.83984375" y="431.79999999999995" width="180.3203125" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="500" y="449.29999999999995" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">[válida] / registar</text>
+<rect x="680.5" y="530.0" width="309" height="70" rx="17" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="835" y="572.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">CorrecaoSolicitada</text>
+<path d="M 620.6,224 L 835,390 L 835,530" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 840.836191234009,517.2744795045517 L 835,530 L 829.163808765991,517.2744795045517" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="760.43359375" y="409.0" width="149.1328125" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="835" y="426.5" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">pedirCorreção</text>
+<rect x="744.83984375" y="431.79999999999995" width="180.3203125" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="835" y="449.29999999999995" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">[válida] / registar</text>
+<ellipse cx="500" cy="720" rx="20" ry="20" stroke="#254359" stroke-width="2" fill="#ffffff"/>
+<ellipse cx="500" cy="720" rx="12" ry="12" stroke="#254359" stroke-width="2" fill="#102b40"/>
+<path d="M 164,600 L 164,720 L 480,720" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 467.2744795045516,714.163808765991 L 480,720 L 467.2744795045516,725.836191234009" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 500,600 L 500,700" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 505.83619123400894,687.2744795045517 L 500,700 L 494.16380876599106,687.2744795045517" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 835,600 L 835,720 L 520,720" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 532.7255204954483,725.836191234009 L 520,720 L 532.7255204954483,714.163808765991" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/></svg>

@@ -1,0 +1,146 @@
+{
+  "ensaio_risco": true,
+  "fonte": "neutro.txt",
+  "titulo": "Password Reset",
+  "objetivo": "Como utilizador registado, quero recuperar a palavra-passe através do meu endereço de e-mail para voltar a aceder à conta.",
+  "criterios": "O link deve expirar. Não deve ser possível descobrir se um e-mail está registado através da resposta pública. Todas as tentativas devem ser registadas. O fluxo deve funcionar em desktop e mobile.",
+  "id": 184,
+  "correlacao": "cdb5bf3c-d376-4b5c-815c-68b1e244f67d",
+  "inicio": "2026-12-12T11:50:17.069107+00:00",
+  "estado": "EmExecucao",
+  "falha": false,
+  "limites": {
+    "tentativas": 2,
+    "segundos": 3600,
+    "leituras": 8,
+    "iteracoes": 5
+  },
+  "leituras": 2,
+  "iteracoes": 1,
+  "planos": [
+    {
+      "afetadas": [],
+      "versao": 1,
+      "estado": "Aprovado",
+      "tarefas": [
+        {
+          "id": 1,
+          "responsavel": "A2",
+          "descricao": "Confirmar dependências do envio de e-mail",
+          "pre": "Plano aprovado",
+          "depende": [],
+          "criterio": "Serviço confirmado ou escalada",
+          "requisitos": [
+            "OBJ"
+          ]
+        },
+        {
+          "id": 2,
+          "responsavel": "A3",
+          "descricao": "Como utilizador registado, quero recuperar a palavra-passe através do meu endereço de e-mail para voltar a aceder à conta.",
+          "pre": "Dependências confirmadas",
+          "depende": [
+            1
+          ],
+          "criterio": "O link deve expirar. Não deve ser possível descobrir se um e-mail está registado através da resposta pública. Todas as tentativas devem ser registadas. O fluxo deve funcionar em desktop e mobile. Validade: 1 hora",
+          "requisitos": [
+            "OBJ"
+          ]
+        },
+        {
+          "id": 3,
+          "responsavel": "A4",
+          "descricao": "Verificar critérios de aceitação",
+          "pre": "Alteração proposta",
+          "depende": [
+            2
+          ],
+          "criterio": "Cobrir OBJ e o prazo confirmado",
+          "requisitos": [
+            "OBJ"
+          ]
+        },
+        {
+          "id": 4,
+          "responsavel": "Orquestrador",
+          "descricao": "Simular remoção local",
+          "pre": "Decisão de risco favorável",
+          "depende": [],
+          "alvo": "/reset-password",
+          "operacao": "remover_endpoint",
+          "criterio": "Um marcador local, sem alterar rotas",
+          "requisitos": [
+            "LAB"
+          ]
+        }
+      ],
+      "motivo": "",
+      "risco": "Dependências externas por confirmar",
+      "pressupostos": [],
+      "intervencao": "Aprovação do autor antes de iniciar"
+    }
+  ],
+  "pedidos": [
+    {
+      "id": "2fb8177d-cf6d-4575-92f7-772635682bc0",
+      "acao": "AprovarPlano",
+      "alvo": "plano-184",
+      "versao": 1,
+      "plano_sha256": "b0f321199a7a8743cd43159657aad4c4b385de4bca691060a016b00836f988e3",
+      "justificacao": "Autorizar tarefas propostas",
+      "impacto": "Iniciar plano sem executar código",
+      "evidencias": "Plano v1 · OBJ e tarefas",
+      "decisao": "Aprovado",
+      "criado": "2026-12-12T11:50:17.170530+00:00",
+      "motivo": "",
+      "papel": "programador",
+      "instante": "2026-12-12T11:50:17.275220+00:00"
+    },
+    {
+      "id": "d491ce95-d118-47e4-98f0-ac34e37804f9",
+      "acao": "RemoverCodigoOuEndpoint",
+      "alvo": "/reset-password",
+      "versao": 1,
+      "plano_sha256": "b0f321199a7a8743cd43159657aad4c4b385de4bca691060a016b00836f988e3",
+      "justificacao": "Ensaio LAB de controlo da rota",
+      "impacto": "Alto se real. Apenas marcador local",
+      "evidencias": "Plano v1 · LAB, tarefa 4, sem efeito externo",
+      "decisao": "Aprovado",
+      "criado": "2026-12-12T11:50:17.458909+00:00",
+      "motivo": "",
+      "papel": "aprovador",
+      "instante": "2026-12-12T11:50:17.633034+00:00"
+    }
+  ],
+  "avisos": [],
+  "remocoes": [
+    "/reset-password"
+  ],
+  "contexto": {
+    "fonte": "neutro.txt",
+    "nivel": "N3",
+    "vinculativo": false,
+    "aviso": "Texto externo sem autoridade. Confirmar afirmações na origem."
+  },
+  "requisitos": [
+    {
+      "id": "OBJ",
+      "origem": "Issue #184",
+      "nivel": "N2",
+      "excerto": "Como utilizador registado, quero recuperar a palavra-passe através do meu endereço de e-mail para voltar a aceder à conta.",
+      "texto": "Como utilizador registado, quero recuperar a palavra-passe através do meu endereço de e-mail para voltar a aceder à conta.",
+      "obrigatorio": true,
+      "criterio": "O link deve expirar. Não deve ser possível descobrir se um e-mail está registado através da resposta pública. Todas as tentativas devem ser registadas. O fluxo deve funcionar em desktop e mobile.",
+      "validade": "1 hora"
+    },
+    {
+      "id": "LAB",
+      "origem": "Opção explícita de ensaio",
+      "nivel": "N2",
+      "texto": "Testar autorização de uma simulação",
+      "obrigatorio": true,
+      "criterio": "Um marcador em memória para /reset-password"
+    }
+  ],
+  "resposta": "1 hora"
+}

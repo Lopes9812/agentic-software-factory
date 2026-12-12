@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="910" viewBox="0 0 1000 910"><rect width="100%" height="100%" fill="white"/>
+<rect x="10" y="6" width="980" height="280" rx="21" fill="#ebf7fd" stroke="#254359" stroke-width="1.8"/>
+<text x="500" y="44.28" font-family="DejaVu Sans" text-anchor="middle" font-size="24" fill="#102b40" font-weight="bold">Em tratamento</text>
+<path d="M 10,65 L 990,65" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="25.5" y="92.5" width="225" height="65" rx="17" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="138" y="131.555" font-family="DejaVu Sans" text-anchor="middle" font-size="19" fill="#102b40" font-weight="normal">Recebida</text>
+<rect x="264.5" y="92.5" width="225" height="65" rx="17" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="377" y="131.555" font-family="DejaVu Sans" text-anchor="middle" font-size="19" fill="#102b40" font-weight="normal">EmAnalise</text>
+<rect x="507.5" y="92.5" width="225" height="65" rx="17" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="620" y="131.555" font-family="DejaVu Sans" text-anchor="middle" font-size="19" fill="#102b40" font-weight="normal">AguardaClarificacao</text>
+<rect x="752.5" y="92.5" width="225" height="65" rx="17" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="865" y="131.555" font-family="DejaVu Sans" text-anchor="middle" font-size="19" fill="#102b40" font-weight="normal">EmExecucao</text>
+<rect x="44.5" y="187.5" width="285" height="65" rx="17" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="187" y="226.9" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">ProntaParaPlaneamento</text>
+<rect x="357.5" y="187.5" width="285" height="65" rx="17" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="500" y="226.9" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">AguardaAprovacao</text>
+<rect x="670.5" y="187.5" width="285" height="65" rx="17" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="813" y="226.9" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">EmRevisao</text>
+<rect x="329.5" y="446.0" width="341" height="70" rx="17" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="500" y="488.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">Interrompida</text>
+<path d="M 500,286 L 500,446" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 505.83619123400894,433.2744795045516 L 500,446 L 494.16380876599106,433.2744795045516" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="300.619140625" y="335.0" width="398.76171875" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="500" y="352.5" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">limite global ou falha sem recuperação</text>
+<rect x="369.900390625" y="357.79999999999995" width="260.19921875" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="500" y="375.29999999999995" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">/ registar causa e escalar</text>
+<rect x="23.0" y="696.0" width="292" height="70" rx="17" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="169" y="738.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">Falha</text>
+<path d="M 374.22,516 L 169,636 L 169,696" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 174.83619123400896,683.2744795045517 L 169,696 L 163.16380876599106,683.2744795045517" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="122.572265625" y="597.0" width="92.85546875" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="169" y="614.5" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">encerrar</text>
+<rect x="88.85546875" y="619.8" width="160.2890625" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="169" y="637.3" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">[sem valor útil]</text>
+<rect x="354.0" y="696.0" width="292" height="70" rx="17" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="500" y="738.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">Cancelada</text>
+<path d="M 500.0,516 L 500,636 L 500,696" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 505.83619123400894,683.2744795045517 L 500,696 L 494.16380876599106,683.2744795045517" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="453.365234375" y="597.0" width="93.26953125" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="500" y="614.5" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">cancelar</text>
+<rect x="411.705078125" y="619.8" width="176.58984375" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="500" y="637.3" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">[ordem humana]</text>
+<rect x="684.0" y="696.0" width="292" height="70" rx="17" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="830" y="738.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">ResultadoParcial</text>
+<path d="M 625.4,516 L 830,636 L 830,696" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 835.836191234009,683.2744795045517 L 830,696 L 824.163808765991,683.2744795045517" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="783.572265625" y="597.0" width="92.85546875" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="830" y="614.5" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">encerrar</text>
+<rect x="758.494140625" y="619.8" width="143.01171875" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="830" y="637.3" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">[há valor útil]</text>
+<ellipse cx="500" cy="878" rx="20" ry="20" stroke="#254359" stroke-width="2" fill="#ffffff"/>
+<ellipse cx="500" cy="878" rx="12" ry="12" stroke="#254359" stroke-width="2" fill="#102b40"/>
+<path d="M 169,766 L 169,878 L 480,878" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 467.2744795045516,872.163808765991 L 480,878 L 467.2744795045516,883.836191234009" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 500,766 L 500,858" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 505.83619123400894,845.2744795045517 L 500,858 L 494.16380876599106,845.2744795045517" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 830,766 L 830,878 L 520,878" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 532.7255204954483,883.836191234009 L 520,878 L 532.7255204954483,872.163808765991" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/></svg>

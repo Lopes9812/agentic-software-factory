@@ -1,0 +1,244 @@
+@startuml enum-TipoEventoAuditoria
+skinparam shadowing false
+skinparam classBackgroundColor #83CFEE
+hide circle
+enum TipoEventoAuditoria {
+  TRANSICAO_ESTADO
+  CLARIFICACAO_REGISTADA
+  CLARIFICACAO_RESPONDIDA
+  REQUISITO_VALIDADO
+  PLANO_CRIADO
+  TAREFA_ATUALIZADA
+  EXECUCAO_INICIADA
+  EXECUCAO_TERMINADA
+  CHANGESET_CRIADO
+  CHANGESET_SUBMETIDO_REVISAO
+  REVISAO_DECISAO_REGISTADA
+  PEDIDO_APROVACAO_CRIADO
+  APROVACAO_CONCEDIDA
+  APROVACAO_REJEITADA
+  CORRECAO_SOLICITADA
+  ACAO_AUTORIZADA
+  ACAO_BLOQUEADA
+  TESTE_EXECUTADO
+  POLITICA_VIOLADA
+  EVENTO_SEGURANCA
+  ENTRADA_CLASSIFICADA
+  POLITICA_ALTERADA
+  REPLANEAMENTO
+  LIMITE_ATINGIDO
+  ESCALADA
+  FERRAMENTA_EXECUTADA
+  LLM_CONSULTADO
+}
+@enduml
+
+@startuml enum-TipoAgente
+skinparam shadowing false
+skinparam classBackgroundColor #83CFEE
+hide circle
+enum TipoAgente {
+  Requisitos
+  PlaneamentoImpacto
+  Desenvolvimento
+  Testes
+  RevisaoSeguranca
+}
+@enduml
+
+@startuml enum-TipoAlteracao
+skinparam shadowing false
+skinparam classBackgroundColor #83CFEE
+hide circle
+enum TipoAlteracao {
+  Criacao
+  Modificacao
+  Eliminacao
+  Renomeacao
+  Configuracao
+  Dependencia
+}
+@enduml
+
+@startuml enum-EstadoPlano
+skinparam shadowing false
+skinparam classBackgroundColor #83CFEE
+hide circle
+enum EstadoPlano {
+  Rascunho
+  AguardaAprovacao
+  Aprovado
+  Rejeitado
+  Substituido
+}
+@enduml
+
+@startuml enum-EstadoChangeSet
+skinparam shadowing false
+skinparam classBackgroundColor #83CFEE
+hide circle
+enum EstadoChangeSet {
+  Proposto
+  EmRevisao
+  CorrecaoPedida
+  Rejeitado
+  Aprovado
+  Integrado
+  Substituido
+}
+@enduml
+
+@startuml enum-CategoriaAfetado
+skinparam shadowing false
+skinparam classBackgroundColor #83CFEE
+hide circle
+enum CategoriaAfetado {
+  Componente
+  Modulo
+  Teste
+  DependenciaExterna
+}
+@enduml
+
+@startuml enum-EstadoClarificacao
+skinparam shadowing false
+skinparam classBackgroundColor #83CFEE
+hide circle
+enum EstadoClarificacao {
+  Pendente
+  Respondido
+  EncerradoSemResposta
+}
+@enduml
+
+@startuml enum-NivelConfianca
+skinparam shadowing false
+skinparam classBackgroundColor #83CFEE
+hide circle
+enum NivelConfianca {
+  N1
+  N2
+  N3
+}
+@enduml
+
+@startuml enum-ClassePermissao
+skinparam shadowing false
+skinparam classBackgroundColor #83CFEE
+hide circle
+enum ClassePermissao {
+  L
+  E
+  A
+}
+@enduml
+
+@startuml enum-EstadoExecucao
+skinparam shadowing false
+skinparam classBackgroundColor #83CFEE
+hide circle
+enum EstadoExecucao {
+  Planeada
+  EmCurso
+  Interrompida
+  Sucesso
+  ResultadoParcial
+  Falha
+  Cancelada
+}
+@enduml
+
+@startuml enum-EstadoIssue
+skinparam shadowing false
+skinparam classBackgroundColor #83CFEE
+hide circle
+enum EstadoIssue {
+  Recebida
+  EmAnalise
+  AguardaClarificacao
+  ProntaParaPlaneamento
+  EmExecucao
+  EmRevisao
+  AguardaAprovacao
+  Interrompida
+  Sucesso
+  ResultadoParcial
+  Falha
+  Rejeitada
+  Cancelada
+}
+@enduml
+
+@startuml enum-EstadoValidacao
+skinparam shadowing false
+skinparam classBackgroundColor #83CFEE
+hide circle
+enum EstadoValidacao {
+  Pendente
+  Validado
+  Rejeitado
+}
+@enduml
+
+@startuml enum-ResultadoTeste
+skinparam shadowing false
+skinparam classBackgroundColor #83CFEE
+hide circle
+enum ResultadoTeste {
+  Passou
+  Falhou
+  Inconclusivo
+}
+@enduml
+
+@startuml enum-TipoAcaoAprovacao
+skinparam shadowing false
+skinparam classBackgroundColor #83CFEE
+hide circle
+enum TipoAcaoAprovacao {
+  AcaoNaoClassificada
+  AprovarPlano
+  ValidarRequisito
+  AlargarAmbito
+  IntegrarRamoPrincipal
+  RemoverCodigoOuEndpoint
+  AlterarConfiguracaoOuDependencias
+}
+@enduml
+
+@startuml enum-EstadoTarefa
+skinparam shadowing false
+skinparam classBackgroundColor #83CFEE
+hide circle
+enum EstadoTarefa {
+  Pendente
+  EmCurso
+  Concluida
+  Bloqueada
+  Cancelada
+}
+@enduml
+
+@startuml enum-Decisao
+skinparam shadowing false
+skinparam classBackgroundColor #83CFEE
+hide circle
+enum Decisao {
+  Aprovado
+  Rejeitado
+  CorrecaoSolicitada
+}
+@enduml
+
+@startuml enum-PapelUtilizador
+skinparam shadowing false
+skinparam classBackgroundColor #83CFEE
+hide circle
+enum PapelUtilizador {
+  programador
+  aprovador
+  administrador
+  auditor
+}
+@enduml
+

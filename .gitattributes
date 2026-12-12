@@ -1,0 +1,11 @@
+# Manter os bytes dos ficheiros abrangidos por SHA256SUMS.txt em todos os sistemas.
+prototipo/** text eol=lf
+modelos/** text eol=lf
+modelos/*.png binary
+verificacao/** text eol=lf
+LEIA-ME.txt text eol=lf
+SHA256SUMS.txt text eol=lf
+*.docx binary
+*.pdf binary
+*.zip binary
+entrega/*.zip.* binary

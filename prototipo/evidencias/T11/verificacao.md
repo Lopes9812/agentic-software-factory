@@ -1,0 +1,10 @@
+- OK · submeter → 0
+- OK · !responder "não sei" → 1
+- OK · responder "45 minutos" → 0
+- OK · estado → 0
+- OK · --papel auditor historico → 0
+- OK · Estado final AguardaAprovacao
+- OK · Histórico contínuo
+- OK · Eventos datados e atribuídos
+- OK · Clarificação explícita
+- OK · Sem resposta fictícia nem evento órfão

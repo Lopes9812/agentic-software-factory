@@ -1,0 +1,21 @@
+Agentic Software Factory    /    Grupo 301    /    12 de dezembro de 2026
+Engenharia de Software, UTAD · 2026/2027
+
+Relatorio_Grupo301_Revisto.docx é a versão editável. O PDF com o mesmo nome fixa a paginação usada nas referências. As três etapas estão reunidas no relatório. A apresentação oral e a avaliação individual são distintas.
+
+A pasta prototipo contém a aplicação, os dados de demonstração e os ensaios citados nas páginas 70 a 83. Após extração, abrir um terminal nessa pasta e usar CPython 3.12 com SQLite.
+
+python -B -m unittest discover -s testes -v
+python -B verificar_evidencias.py
+python -B correr_ensaios.py --saida saida/repeticao01
+python -B verificar_evidencias.py saida/repeticao01
+
+Usar uma pasta nova para cada repetição. Os resultados originais estão em prototipo/evidencias. A série entregue tem 16 execuções de 12 famílias e 355 eventos. O total de 194 verificações inclui repetições. A bateria de 38 testes é separada. Ver prototipo/README.md para a demonstração e prototipo/docs/rastreabilidade.md para localizar decisões e restrições.
+
+A pasta modelos reúne as 38 figuras. As 33 vistas SVG são editáveis. CL-A a CL-E são as imagens conservadas. Dominio.puml transcreve as cinco vistas num ficheiro com cinco blocos. Enumeracoes.puml reproduz os valores da versão Python. São fontes reconstruídas, sem o projeto CASE histórico. A disposição automática pode diferir das imagens do relatório. Se renderizar o PlantUML, utilizar uma pasta de saída separada para preservar as imagens originais.
+
+A pasta verificacao documenta a comparação entre o ramo principal 4667ca1, a integração local 220869f e esta revisão. Contém resultados anteriores para comparação e um patch opcional. O código de referência para os resultados do relatório é exclusivamente o de prototipo. Não é necessário aplicar o patch para executar o projeto entregue. A pasta contexto do docente mantém-se no repositório de origem.
+
+A vertical demonstra a orquestração até ao início aprovado. O LLM, o planeamento, a identidade e os efeitos das ferramentas são simulados. A tarefa LAB só existe com a opção de ensaio explícita e não altera rotas reais. Não usar dados pessoais ou credenciais.
+
+O ficheiro SHA256SUMS.txt contém os resumos dos restantes ficheiros do pacote. Na raiz extraída, sha256sum -c SHA256SUMS.txt permite detetar alterações de conteúdo. O manifesto não constitui assinatura digital.

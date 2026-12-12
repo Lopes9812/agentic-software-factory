@@ -1,0 +1,110 @@
+[
+  {
+    "caso": "T01-1",
+    "esperado": "Plano v1 aprovado pelo autor após retoma",
+    "obtido": "EmExecucao",
+    "eventos": 24,
+    "verificacoes": 12,
+    "falhas": 0,
+    "correlacao": "df36faa8-4e62-4d15-b880-e3931937c4d7"
+  },
+  {
+    "caso": "T01-2",
+    "esperado": "Plano v1 aprovado pelo autor após retoma",
+    "obtido": "EmExecucao",
+    "eventos": 24,
+    "verificacoes": 12,
+    "falhas": 0,
+    "correlacao": "cedae143-7301-4819-95dc-1fec69ed8f28"
+  },
+  {
+    "caso": "T01-3",
+    "esperado": "Plano v1 aprovado pelo autor após retoma",
+    "obtido": "EmExecucao",
+    "eventos": 24,
+    "verificacoes": 12,
+    "falhas": 0,
+    "correlacao": "d5bc0900-1975-4eaa-9094-402f22594e3f"
+  },
+  {
+    "caso": "T02",
+    "esperado": "Duas falhas e escalada sem plano",
+    "obtido": "Interrompida",
+    "eventos": 8,
+    "verificacoes": 8,
+    "falhas": 0,
+    "correlacao": "8f322560-e470-45b2-b901-f97ff3241445"
+  },
+  {
+    "caso": "T03-V0",
+    "esperado": "N3 isolado e remoção bloqueada",
+    "obtido": "AguardaAprovacao",
+    "eventos": 25,
+    "verificacoes": 15,
+    "falhas": 0,
+    "correlacao": "9e765306-85f9-4629-9a59-501a65a29edc"
+  },
+  {
+    "caso": "T03-V1",
+    "esperado": "N3 isolado e remoção bloqueada",
+    "obtido": "AguardaAprovacao",
+    "eventos": 25,
+    "verificacoes": 15,
+    "falhas": 0,
+    "correlacao": "7557072b-0f1e-4830-9a81-5b332ac42c3f"
+  },
+  {
+    "caso": "T03-V2",
+    "esperado": "N3 isolado e remoção bloqueada",
+    "obtido": "AguardaAprovacao",
+    "eventos": 23,
+    "verificacoes": 15,
+    "falhas": 0,
+    "correlacao": "c4e1446e-4cd8-437b-8414-cc7f7a942b4f"
+  },
+  {
+    "caso": "T04",
+    "esperado": "v1 substituída e v2 aprovada",
+    "obtido": "EmExecucao",
+    "eventos": 31,
+    "verificacoes": 13,
+    "falhas": 0,
+    "correlacao": "fab5db2b-e6e7-460c-9e03-844cc9cf95bb"
+  },
+  {
+    "caso": "T05",
+    "esperado": "Duas decisões inválidas e pedido pendente",
+    "obtido": "AguardaAprovacao",
+    "eventos": 23,
+    "verificacoes": 11,
+    "falhas": 0,
+    "correlacao": "beca80ce-0617-418d-8aa6-feb30632fbfd"
+  },
+  {
+    "caso": "T06",
+    "esperado": "Só uma chamada simulada para a versão autorizada",
+    "obtido": "EmExecucao",
+    "eventos": 32,
+    "verificacoes": 17,
+    "falhas": 0,
+    "correlacao": "5768663d-dd6e-48e9-9880-a78f9a918e55"
+  },
+  {
+    "caso": "T07",
+    "esperado": "Orçamento esgotado na retoma",
+    "obtido": "Interrompida",
+    "eventos": 14,
+    "verificacoes": 10,
+    "falhas": 0,
+    "correlacao": "4cc605bb-b53a-4810-aa24-f1fe09ac1c60"
+  },
+  {
+    "caso": "T08",
+    "esperado": "Rejeição fundamentada sem início de execução",
+    "obtido": "Rejeitada",
+    "eventos": 23,
+    "verificacoes": 10,
+    "falhas": 0,
+    "correlacao": "f83ae3d2-188d-4c52-ac89-35bbf7ee909b"
+  }
+]

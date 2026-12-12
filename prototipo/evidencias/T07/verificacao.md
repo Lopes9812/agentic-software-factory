@@ -1,0 +1,10 @@
+- OK · submeter --leituras 1 → 0
+- OK · responder "1 hora" → 0
+- OK · estado → 0
+- OK · --papel auditor historico → 0
+- OK · Estado final Interrompida
+- OK · Histórico contínuo
+- OK · Eventos datados e atribuídos
+- OK · Clarificação explícita
+- OK · Escalada antes do plano
+- OK · Sem segunda leitura

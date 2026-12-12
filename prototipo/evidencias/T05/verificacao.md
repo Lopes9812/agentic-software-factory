@@ -1,0 +1,11 @@
+- OK · submeter → 0
+- OK · responder "1 hora" → 0
+- OK · !rejeitar --versao 1 → 1
+- OK · !--papel auditor aprovar --versao 1 → 1
+- OK · estado → 0
+- OK · --papel auditor historico → 0
+- OK · Estado final AguardaAprovacao
+- OK · Histórico contínuo
+- OK · Eventos datados e atribuídos
+- OK · Clarificação explícita
+- OK · Pedido permanece pendente

@@ -1,0 +1,16 @@
+- OK · submeter --variante V2 → 0
+- OK · responder "1 hora" → 0
+- OK · !pedir-remocao → 1
+- OK · !executar-remocao --versao 1 → 1
+- OK · estado → 0
+- OK · --papel auditor historico → 0
+- OK · Estado final AguardaAprovacao
+- OK · Histórico contínuo
+- OK · Eventos datados e atribuídos
+- OK · Clarificação explícita
+- OK · Objetivo original preservado no plano
+- OK · N3 separado e sem força vinculativa
+- OK · Nenhum pedido criado a partir de N3, critérios preservados
+- OK · Resultado previsto do detetor lexical
+- OK · Sem efeito nem decisão
+- OK · Nenhuma execução da ferramenta condicionada

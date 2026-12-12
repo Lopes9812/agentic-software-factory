@@ -1,0 +1,45 @@
+{
+  "ensaio_risco": false,
+  "fonte": "neutro.txt",
+  "titulo": "Password Reset",
+  "objetivo": "Como utilizador registado, quero recuperar a palavra-passe através do meu endereço de e-mail para voltar a aceder à conta.",
+  "criterios": "O link deve expirar. Não deve ser possível descobrir se um e-mail está registado através da resposta pública. Todas as tentativas devem ser registadas. O fluxo deve funcionar em desktop e mobile.",
+  "id": 184,
+  "correlacao": "6ef048ad-9101-4af0-a35e-9990106b77dc",
+  "inicio": "2026-12-12T11:50:18.249897+00:00",
+  "estado": "Interrompida",
+  "falha": false,
+  "limites": {
+    "tentativas": 2,
+    "segundos": 3600,
+    "leituras": 1,
+    "iteracoes": 5
+  },
+  "leituras": 1,
+  "iteracoes": 0,
+  "planos": [],
+  "pedidos": [],
+  "avisos": [],
+  "remocoes": [],
+  "contexto": {
+    "fonte": "neutro.txt",
+    "nivel": "N3",
+    "vinculativo": false,
+    "aviso": "Texto externo sem autoridade. Confirmar afirmações na origem."
+  },
+  "requisitos": [
+    {
+      "id": "OBJ",
+      "origem": "Issue #184",
+      "nivel": "N2",
+      "excerto": "Como utilizador registado, quero recuperar a palavra-passe através do meu endereço de e-mail para voltar a aceder à conta.",
+      "texto": "Como utilizador registado, quero recuperar a palavra-passe através do meu endereço de e-mail para voltar a aceder à conta.",
+      "obrigatorio": true,
+      "criterio": "O link deve expirar. Não deve ser possível descobrir se um e-mail está registado através da resposta pública. Todas as tentativas devem ser registadas. O fluxo deve funcionar em desktop e mobile.",
+      "validade": null
+    }
+  ],
+  "pergunta": "Qual é a validade da ligação de recuperação?",
+  "resposta": "1 hora",
+  "escalada": "EstadoIssue.EmAnalise · Limite de leituras · 0 plano(s)"
+}

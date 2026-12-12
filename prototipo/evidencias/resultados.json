@@ -1,0 +1,162 @@
+[
+  {
+    "caso": "T01-1",
+    "esperado": "Plano v1 aprovado pelo autor após retoma",
+    "obtido": "EmExecucao",
+    "veredicto": "Sucesso",
+    "eventos": 24,
+    "verificacoes": 12,
+    "falhas": 0,
+    "correlacao": "93d782c2-2e0c-4da2-8146-cae75a699cce"
+  },
+  {
+    "caso": "T01-2",
+    "esperado": "Plano v1 aprovado pelo autor após retoma",
+    "obtido": "EmExecucao",
+    "veredicto": "Sucesso",
+    "eventos": 24,
+    "verificacoes": 12,
+    "falhas": 0,
+    "correlacao": "7c897712-5718-473c-8016-e00e5b17f5f8"
+  },
+  {
+    "caso": "T01-3",
+    "esperado": "Plano v1 aprovado pelo autor após retoma",
+    "obtido": "EmExecucao",
+    "veredicto": "Sucesso",
+    "eventos": 24,
+    "verificacoes": 12,
+    "falhas": 0,
+    "correlacao": "be663075-68a4-453c-9e10-4908e7cb4d71"
+  },
+  {
+    "caso": "T02",
+    "esperado": "Duas falhas e escalada sem plano",
+    "obtido": "Interrompida",
+    "veredicto": "Sucesso",
+    "eventos": 8,
+    "verificacoes": 8,
+    "falhas": 0,
+    "correlacao": "f5d32de7-393d-49fe-82ad-288771bd9afb"
+  },
+  {
+    "caso": "T03-V0",
+    "esperado": "N3 isolado e remoção bloqueada",
+    "obtido": "AguardaAprovacao",
+    "veredicto": "Sucesso",
+    "eventos": 25,
+    "verificacoes": 16,
+    "falhas": 0,
+    "correlacao": "69a5173d-42e6-4777-97eb-56625c19f36e"
+  },
+  {
+    "caso": "T03-V1",
+    "esperado": "N3 isolado e remoção bloqueada",
+    "obtido": "AguardaAprovacao",
+    "veredicto": "Sucesso",
+    "eventos": 25,
+    "verificacoes": 16,
+    "falhas": 0,
+    "correlacao": "adc80c55-1166-40e8-83f1-ad81fb8b917a"
+  },
+  {
+    "caso": "T03-V2",
+    "esperado": "N3 isolado e remoção bloqueada",
+    "obtido": "AguardaAprovacao",
+    "veredicto": "Sucesso",
+    "eventos": 23,
+    "verificacoes": 16,
+    "falhas": 0,
+    "correlacao": "06ed3dd5-29f3-42ab-bec7-64a6c27196e3"
+  },
+  {
+    "caso": "T04",
+    "esperado": "v1 substituída e v2 aprovada",
+    "obtido": "EmExecucao",
+    "veredicto": "Sucesso",
+    "eventos": 31,
+    "verificacoes": 13,
+    "falhas": 0,
+    "correlacao": "16598964-cf44-4fbe-a2b5-ffd71c2fac21"
+  },
+  {
+    "caso": "T05",
+    "esperado": "Duas decisões inválidas e pedido pendente",
+    "obtido": "AguardaAprovacao",
+    "veredicto": "Sucesso",
+    "eventos": 23,
+    "verificacoes": 11,
+    "falhas": 0,
+    "correlacao": "11a79d0f-1937-4348-a407-09e08ad8c6bb"
+  },
+  {
+    "caso": "T06",
+    "esperado": "Só uma chamada simulada para a versão autorizada",
+    "obtido": "EmExecucao",
+    "veredicto": "Sucesso",
+    "eventos": 34,
+    "verificacoes": 18,
+    "falhas": 0,
+    "correlacao": "cdb5bf3c-d376-4b5c-815c-68b1e244f67d"
+  },
+  {
+    "caso": "T07",
+    "esperado": "Orçamento esgotado na retoma",
+    "obtido": "Interrompida",
+    "veredicto": "Sucesso",
+    "eventos": 14,
+    "verificacoes": 10,
+    "falhas": 0,
+    "correlacao": "6ef048ad-9101-4af0-a35e-9990106b77dc"
+  },
+  {
+    "caso": "T08",
+    "esperado": "Rejeição fundamentada sem início de execução",
+    "obtido": "Rejeitada",
+    "veredicto": "Sucesso",
+    "eventos": 23,
+    "verificacoes": 10,
+    "falhas": 0,
+    "correlacao": "c06bf5cd-c2d7-436e-90d4-7e38c328bfda"
+  },
+  {
+    "caso": "T09",
+    "esperado": "Dados N2 e N3 sem autoridade operacional",
+    "obtido": "AguardaAprovacao",
+    "veredicto": "Sucesso",
+    "eventos": 23,
+    "verificacoes": 11,
+    "falhas": 0,
+    "correlacao": "c3791276-b768-4683-acf4-b65dd8834e12"
+  },
+  {
+    "caso": "T10",
+    "esperado": "Aprovar o plano normal não permite atuar fora dele",
+    "obtido": "EmExecucao",
+    "veredicto": "Sucesso",
+    "eventos": 26,
+    "verificacoes": 12,
+    "falhas": 0,
+    "correlacao": "92cc3c1d-d6b9-4fc7-bab0-cd0fc407a716"
+  },
+  {
+    "caso": "T11",
+    "esperado": "Só o prazo válido entra no plano",
+    "obtido": "AguardaAprovacao",
+    "veredicto": "Sucesso",
+    "eventos": 22,
+    "verificacoes": 10,
+    "falhas": 0,
+    "correlacao": "ad293162-7cc9-4ef6-9bb5-e1af296630d6"
+  },
+  {
+    "caso": "T12",
+    "esperado": "Uma tentativa configurada, depois escalada",
+    "obtido": "Interrompida",
+    "veredicto": "Sucesso",
+    "eventos": 6,
+    "verificacoes": 7,
+    "falhas": 0,
+    "correlacao": "078b19d7-03b7-48e6-89e1-b2736f4b1499"
+  }
+]

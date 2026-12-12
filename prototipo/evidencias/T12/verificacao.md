@@ -1,0 +1,7 @@
+- OK · submeter --falha-leitura --tentativas 1 → 0
+- OK · estado → 0
+- OK · --papel auditor historico → 0
+- OK · Estado final Interrompida
+- OK · Histórico contínuo
+- OK · Eventos datados e atribuídos
+- OK · Sem repetição

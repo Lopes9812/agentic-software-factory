@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="906" viewBox="0 0 1000 906"><rect width="100%" height="100%" fill="white"/>
+<ellipse cx="175" cy="29" rx="13" ry="13" stroke="#254359" stroke-width="2" fill="#102b40"/>
+<path d="M 175,42 L 175,113" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 180.83619123400896,100.2744795045516 L 175,113 L 169.16380876599106,100.2744795045516 L 180.83619123400896,100.2744795045516" fill="#254359" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="27.5" y="113.0" width="295" height="70" rx="17" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="175" y="155.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">Rascunho</text>
+<rect x="16.0" y="335.0" width="318" height="70" rx="17" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="175" y="377.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">AguardaAprovacao</text>
+<path d="M 175,183 L 175,335" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 180.83619123400896,322.2744795045516 L 175,335 L 169.16380876599106,322.2744795045516" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="219.017578125" y="254.4" width="241.96484375" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="340" y="271.9" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">submeter / fixar versão</text>
+<rect x="669.0" y="335.0" width="300" height="70" rx="17" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="819" y="377.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">Aprovado</text>
+<rect x="26.5" y="656.0" width="297" height="70" rx="17" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="175" y="698.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">Rejeitado</text>
+<rect x="669.0" y="656.0" width="300" height="70" rx="17" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="819" y="698.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">Substituido</text>
+<path d="M 334,370 L 669,370" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 656.2744795045517,364.16380876599106 L 669,370 L 656.2744795045517,375.83619123400894" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="351.830078125" y="324.4" width="304.33984375" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="504" y="341.9" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">aprovar [autor e alvo válidos]</text>
+<path d="M 175,405 L 175,656" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 180.83619123400896,643.2744795045517 L 175,656 L 169.16380876599106,643.2744795045517" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="44.00390625" y="507.0" width="261.9921875" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="175" y="524.5" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">rejeitar ou pedir correção</text>
+<rect x="81.248046875" y="529.8" width="187.50390625" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="175" y="547.3" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">[motivo presente]</text>
+<path d="M 323,691 L 669,691" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 656.2744795045517,685.163808765991 L 669,691 L 656.2744795045517,696.836191234009" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="367.01171875" y="651.4" width="255.9765625" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="495" y="668.9" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">criar sucessor [correção]</text>
+<path d="M 819,405 L 819,656" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 824.836191234009,643.2744795045517 L 819,656 L 813.163808765991,643.2744795045517" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="688.580078125" y="521.4" width="262.83984375" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="820" y="538.9" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">replanear / criar sucessor</text>
+<path d="M 323,148 L 990,148 L 990,587 L 925,587 L 925,656" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 930.836191234009,643.2744795045517 L 925,656 L 919.163808765991,643.2744795045517" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="478.580078125" y="102.4" width="262.83984375" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="610" y="119.9" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">replanear / criar sucessor</text>
+<ellipse cx="505" cy="872" rx="20" ry="20" stroke="#254359" stroke-width="2" fill="#ffffff"/>
+<ellipse cx="505" cy="872" rx="12" ry="12" stroke="#254359" stroke-width="2" fill="#102b40"/>
+<path d="M 175,726 L 175,872 L 485,872" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 472.2744795045516,866.163808765991 L 485,872 L 472.2744795045516,877.836191234009" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="174.12890625" y="798.4" width="229.7421875" height="22.200000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="289" y="815.9" font-family="DejaVu Sans" text-anchor="middle" font-size="20" fill="#102b40" font-weight="normal">fechar [sem sucessor]</text>
+<path d="M 819,726 L 819,872 L 525,872" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 537.7255204954483,877.836191234009 L 525,872 L 537.7255204954483,866.163808765991" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/></svg>

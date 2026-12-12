@@ -1,0 +1,231 @@
+@startuml CL-A
+skinparam shadowing false
+skinparam classBackgroundColor #83CFEE
+skinparam classBorderColor #233C4F
+skinparam classAttributeIconSize 0
+hide circle
+class Utilizador {
+  nome, email : String
+  papeis : PapelUtilizador [1..*]
+  +temPapel(papel) : Boolean
+}
+class Issue {
+  id : ID
+  titulo, descricao : String
+  dataCriacao : DateTime
+  estado : EstadoIssue
+  prioridade, objetivo, contexto : String
+  restricoes, criteriosAceitacao : String
+  pressupostos : String
+  +alterarEstado(novo, motivo)
+  +solicitarClarificacao(pergunta)
+  +registarPressuposto(texto)
+}
+class PedidoClarificacao {
+  pergunta : String
+  resposta : String [0..1]
+  estado : EstadoClarificacao
+  dataCriacao, prazoResposta : DateTime
+  dataResposta : DateTime [0..1]
+  +responder(texto)
+  +encerrarSemResposta()
+}
+class Requisito {
+  id : ID
+  versao : Integer
+  descricao, origem, excertoOrigem : String
+  nivelConfianca : NivelConfianca
+  criteriosAceitacao : String [1..*]
+  estadoValidacao : EstadoValidacao
+  /obrigatorio : Boolean
+  +validar(decisor)
+  +rejeitar(motivo)
+}
+class ComponenteAfetado {
+  nomeComponente : String
+  categoria : CategoriaAfetado
+  descricaoImpacto, fonte : String
+  confirmado : Boolean
+}
+Utilizador "1" -- "0..*" Issue : autor
+Issue "1" *-- "0..*" PedidoClarificacao
+Issue "1" -- "0..*" Requisito
+Issue "1" -- "0..*" ComponenteAfetado
+@enduml
+
+@startuml CL-B
+skinparam shadowing false
+skinparam classBackgroundColor #83CFEE
+skinparam classBorderColor #233C4F
+skinparam classAttributeIconSize 0
+hide circle
+hide empty members
+class Issue
+class Plano {
+  id : ID
+  versao : Integer
+  estado : EstadoPlano
+  tarefasAfetadas : String [0..*]
+  motivoReplaneamento : String [0..1]
+  riscos, pressupostos : String
+  dataCriacao : DateTime
+  +criarNovaVersao(motivo) : Plano
+}
+class Tarefa {
+  descricao : String
+  estado : EstadoTarefa
+  preCondicoes, criterioConclusao : String
+  +atualizarEstado(novo)
+}
+class Agente {
+  nome : String
+  tipo : TipoAgente
+}
+class Requisito
+Issue "1" -- "0..*" Plano
+Plano "0..*" --> "0..1" Plano : versaoAnterior
+Plano "1" *-- "1..*" Tarefa
+Tarefa "0..*" --> "0..*" Tarefa : dependeDe
+Tarefa "0..*" --> "0..1" Agente : responsável
+Tarefa "0..*" -- "1..*" Requisito : satisfaz
+@enduml
+
+@startuml CL-C
+skinparam shadowing false
+skinparam classBackgroundColor #83CFEE
+skinparam classBorderColor #233C4F
+skinparam classAttributeIconSize 0
+hide circle
+hide empty members
+class Issue
+class Agente
+class Requisito
+class Tarefa
+class Teste {
+  id : UUID
+  resultado : ResultadoTeste [0..1]
+  dataExecucao : DateTime [0..1]
+  criterio : String
+  evidencia : String [0..1]
+  simulado : Boolean [0..1]
+  analise : String [0..1]
+  +registarResultado(resultado, evidencia, simulado)
+}
+class ChangeSet {
+  id : ID
+  versao : Integer
+  dataCriacao : DateTime
+  estado : EstadoChangeSet
+  ramo : String
+  parecer : Decisao [0..1]
+  justificacaoParecer : String [0..1]
+  +submeterRevisao()
+  +registarParecer(resultado, justificacao)
+}
+class Alteracao {
+  ficheiro : String
+  tipo : TipoAlteracao
+  descricao : String
+  foraDoAmbito : Boolean
+  justificacaoExcecao : String [0..1]
+  /injustificada : Boolean
+}
+Issue "1" -- "0..*" ChangeSet
+ChangeSet "0..*" --> "0..1" ChangeSet : versaoAnterior
+ChangeSet "1" *-- "1..*" Alteracao
+ChangeSet "0..*" --> "1" Agente : autor
+ChangeSet "0..*" --> "0..1" Agente : revisor
+Teste "0..*" -- "1..*" Requisito : verifica critério
+Teste "0..*" -- "0..*" Alteracao : verifica alteração
+Alteracao "0..*" --> "0..1" Tarefa : realiza
+@enduml
+
+@startuml CL-D
+skinparam shadowing false
+skinparam classBackgroundColor #83CFEE
+skinparam classBorderColor #233C4F
+skinparam classAttributeIconSize 0
+hide circle
+hide empty members
+class Utilizador
+class Issue
+class Agente
+class Politica {
+  versao : Integer
+  descricao : String
+  dataCriacao : DateTime
+  ativa : Boolean
+  limiteIteracoes : Integer
+  limiteTempo : Duration
+  limiteConsumo, maxTentativas : Integer
+  unidadeConsumo : String
+  prazoClarificacao : Duration
+  +ativar()
+}
+class PedidoAprovacao {
+  id : ID
+  tipoAcao : TipoAcaoAprovacao
+  acao, justificacao, impacto : String
+  evidencias : String [0..*]
+  alvoId : ID
+  versaoAlvo : Integer
+  dataPedido : DateTime
+  decisao : Decisao [0..1]
+  motivo : String [0..1]
+  papelDecisor : PapelUtilizador [0..1]
+  dataDecisao : DateTime [0..1]
+  +decidir(decisao, motivo, decisor)
+}
+class PermissaoFerramenta {
+  ferramenta : String
+  operacoesAutorizadas : String [1..*]
+  reservadaOrquestrador : Boolean
+  ambito : String
+  classePermissao : ClassePermissao
+  ativa : Boolean
+  +autoriza(operacao) : Boolean
+}
+Utilizador "1" -- "0..*" Politica : autor
+Utilizador "0..1" -- "0..*" PedidoAprovacao : decisor
+Issue "1" -- "0..*" PedidoAprovacao
+Politica "1" *-- "1..*" PermissaoFerramenta
+Agente "0..1" -- "0..*" PermissaoFerramenta : titular agêntico
+@enduml
+
+@startuml CL-E
+skinparam shadowing false
+skinparam classBackgroundColor #83CFEE
+skinparam classBorderColor #233C4F
+skinparam classAttributeIconSize 0
+hide circle
+hide empty members
+class Issue
+class Politica
+class Plano
+class Execucao {
+  idCorrelacao : UUID
+  dataInicio : DateTime
+  dataFim : DateTime [0..1]
+  estado : EstadoExecucao
+  causa : String [0..1]
+  iteracoes : Integer
+  +iniciar()
+  +terminar(estado, causa)
+  +interromper(causa)
+}
+class EventoAuditoria {
+  dataHora : DateTime
+  tipo : TipoEventoAuditoria
+  idCorrelacao : UUID
+  simulado : Boolean [0..1]
+  origem, objetoTipo, objetoId : String
+  nivelConfianca : NivelConfianca [0..1]
+  ferramenta : String [0..1]
+  entrada, saida, resultado : String
+  detalhes : String [0..1]
+}
+Issue "1" -- "0..*" Execucao
+Politica "1" -- "0..*" Execucao : versão aplicada
+Execucao "0..1" -- "0..*" EventoAuditoria
+Execucao "0..*" --> "0..1" Plano : plano corrente
+@enduml

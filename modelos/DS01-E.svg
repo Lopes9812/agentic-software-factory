@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="944" viewBox="0 0 1100 944"><rect width="100%" height="100%" fill="white"/>
+<rect x="6" y="119" width="1088" height="660" rx="0" fill="none" stroke="#254359" stroke-width="1.8"/>
+<rect x="6" y="119" width="93" height="42" rx="0" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="53" y="145.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="bold">par</text>
+<rect x="123.0" y="128.34" width="247.1328125" height="24.42" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="127" y="147.59" font-family="DejaVu Sans" text-anchor="start" font-size="22" fill="#102b40" font-weight="bold">[ensaios de cs1 v1]</text>
+<path d="M 106,85 L 106,938" fill="none" stroke="#5f829a" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<rect x="8" y="5" width="196" height="80" rx="0" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="106" y="52.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">:Orquestrador</text>
+<path d="M 402,85 L 402,938" fill="none" stroke="#5f829a" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<rect x="304" y="5" width="196" height="80" rx="0" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="402" y="52.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">:A4</text>
+<path d="M 698,85 L 698,938" fill="none" stroke="#5f829a" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<rect x="600" y="5" width="196" height="80" rx="0" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="698" y="52.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">:A5</text>
+<path d="M 994,85 L 994,938" fill="none" stroke="#5f829a" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<rect x="896" y="5" width="196" height="80" rx="0" fill="#88d1f1" stroke="#254359" stroke-width="1.8"/>
+<text x="994" y="52.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">:Gateway</text>
+<path d="M 106,218 L 402,218" fill="none" stroke="#254359" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 389.2744795045516,212.16380876599106 L 402,218 L 389.2744795045516,223.83619123400894 L 389.2744795045516,212.16380876599106" fill="#254359" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="173.25" y="186.34" width="161.5" height="24.42" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="254.0" y="205.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">testar(cs1 v1)</text>
+<path d="M 402,286 L 994,286" fill="none" stroke="#254359" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 981.2744795045517,280.16380876599106 L 994,286 L 981.2744795045517,291.83619123400894 L 981.2744795045517,280.16380876599106" fill="#254359" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="557.603515625" y="254.34" width="280.79296875" height="24.42" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="698.0" y="273.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">invocar(executar_testes)</text>
+<path d="M 994,354 L 402,354" fill="none" stroke="#254359" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M 414.7255204954484,359.83619123400894 L 402,354 L 414.7255204954484,348.16380876599106" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="577.484375" y="322.34" width="241.03125" height="24.42" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="698.0" y="341.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">resultados simulados</text>
+<path d="M 402,422 L 106,422" fill="none" stroke="#254359" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M 118.7255204954484,427.83619123400894 L 106,422 L 118.7255204954484,416.16380876599106" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="116.6953125" y="390.34" width="274.609375" height="24.42" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="254.0" y="409.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">te1 e te2 com evidência</text>
+<path d="M 6,451 L 1094,451" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<rect x="50.0" y="463.87" width="518.828125" height="23.310000000000002" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="54" y="482.245" font-family="DejaVu Sans" text-anchor="start" font-size="21" fill="#102b40" font-weight="bold">[inspeção independente da mesma versão]</text>
+<path d="M 106,546 L 698,546" fill="none" stroke="#254359" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 685.2744795045517,540.163808765991 L 698,546 L 685.2744795045517,551.836191234009 L 685.2744795045517,540.163808765991" fill="#254359" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="290.0546875" y="514.34" width="223.890625" height="24.42" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="402.0" y="533.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">inspecionar(cs1 v1)</text>
+<path d="M 698,614 L 994,614" fill="none" stroke="#254359" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 981.2744795045517,608.163808765991 L 994,614 L 981.2744795045517,619.836191234009 L 981.2744795045517,608.163808765991" fill="#254359" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="755.37109375" y="582.34" width="181.2578125" height="24.42" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="846.0" y="601.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">invocar(ler_diff)</text>
+<path d="M 994,682 L 698,682" fill="none" stroke="#254359" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M 710.7255204954483,687.836191234009 L 698,682 L 710.7255204954483,676.163808765991" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="784.779296875" y="650.34" width="122.44140625" height="24.42" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="846.0" y="669.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">diferenças</text>
+<path d="M 698,750 L 106,750" fill="none" stroke="#254359" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M 118.7255204954484,755.836191234009 L 106,750 L 118.7255204954484,744.163808765991" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="280.150390625" y="718.34" width="243.69921875" height="24.42" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="402.0" y="737.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">achados preliminares</text>
+<path d="M 106,841 L 698,841" fill="none" stroke="#254359" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 685.2744795045517,835.163808765991 L 698,841 L 685.2744795045517,846.836191234009 L 685.2744795045517,835.163808765991" fill="#254359" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="193.08203125" y="809.34" width="417.8359375" height="24.42" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="402.0" y="828.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">concluirRevisao(achados, resultados)</text>
+<path d="M 698,909 L 106,909" fill="none" stroke="#254359" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M 118.7255204954484,914.836191234009 L 106,909 L 118.7255204954484,903.163808765991" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="253.60546875" y="877.34" width="296.7890625" height="24.42" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="402.0" y="896.59" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="normal">favorável apenas a cs1 v1</text></svg>

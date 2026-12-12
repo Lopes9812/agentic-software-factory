@@ -1,0 +1,10 @@
+- OK · submeter → 0
+- OK · responder "1 hora" → 0
+- OK · rejeitar --versao 1 --motivo "Falta validar o SMTP" → 0
+- OK · estado → 0
+- OK · --papel auditor historico → 0
+- OK · Estado final Rejeitada
+- OK · Histórico contínuo
+- OK · Eventos datados e atribuídos
+- OK · Clarificação explícita
+- OK · Motivo preservado e execução não iniciada

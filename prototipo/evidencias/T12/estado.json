@@ -1,0 +1,25 @@
+{
+  "ensaio_risco": false,
+  "fonte": "neutro.txt",
+  "titulo": "Password Reset",
+  "objetivo": "Como utilizador registado, quero recuperar a palavra-passe através do meu endereço de e-mail para voltar a aceder à conta.",
+  "criterios": "O link deve expirar. Não deve ser possível descobrir se um e-mail está registado através da resposta pública. Todas as tentativas devem ser registadas. O fluxo deve funcionar em desktop e mobile.",
+  "id": 184,
+  "correlacao": "078b19d7-03b7-48e6-89e1-b2736f4b1499",
+  "inicio": "2026-12-12T11:50:20.971479+00:00",
+  "estado": "Interrompida",
+  "falha": true,
+  "limites": {
+    "tentativas": 1,
+    "segundos": 3600,
+    "leituras": 8,
+    "iteracoes": 5
+  },
+  "leituras": 1,
+  "iteracoes": 0,
+  "planos": [],
+  "pedidos": [],
+  "avisos": [],
+  "remocoes": [],
+  "escalada": "EstadoIssue.EmAnalise · Tempo excedido em 1 tentativa(s) de leitura · 0 plano(s)"
+}

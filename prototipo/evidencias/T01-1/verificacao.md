@@ -1,0 +1,12 @@
+- OK · submeter → 0
+- OK · responder "1 hora" → 0
+- OK · aprovar --versao 1 → 0
+- OK · estado → 0
+- OK · --papel auditor historico → 0
+- OK · Estado final EmExecucao
+- OK · Histórico contínuo
+- OK · Eventos datados e atribuídos
+- OK · Clarificação explícita
+- OK · Retoma do pedido pendente
+- OK · Plano e prazo confirmados
+- OK · Autorização antes do início

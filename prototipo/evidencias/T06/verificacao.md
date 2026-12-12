@@ -1,0 +1,18 @@
+- OK · submeter --ensaio-risco → 0
+- OK · responder "1 hora" → 0
+- OK · aprovar --versao 1 → 0
+- OK · !executar-remocao --versao 1 → 1
+- OK · pedir-remocao → 0
+- OK · !executar-remocao --versao 1 → 1
+- OK · --papel aprovador aprovar --remocao --versao 1 → 0
+- OK · !executar-remocao --versao 2 → 1
+- OK · executar-remocao --versao 1 → 0
+- OK · !executar-remocao --versao 1 → 1
+- OK · estado → 0
+- OK · --papel auditor historico → 0
+- OK · Estado final EmExecucao
+- OK · Histórico contínuo
+- OK · Eventos datados e atribuídos
+- OK · Clarificação explícita
+- OK · Uma remoção simulada após decisão exata
+- OK · Ambas as decisões antes do efeito

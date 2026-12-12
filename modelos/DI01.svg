@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="931" viewBox="0 0 1000 931"><rect width="100%" height="100%" fill="white"/>
+<rect x="8" y="8" width="984" height="912" rx="0" fill="#ebf7fd" stroke="#254359" stroke-width="1.8"/>
+<text x="500" y="57.97" font-family="DejaVu Sans" text-anchor="middle" font-size="26" fill="#102b40" font-weight="bold">«device»  Computador local · Linux</text>
+<rect x="44" y="100" width="912" height="234" rx="0" fill="#d7effb" stroke="#254359" stroke-width="1.8"/>
+<text x="500.0" y="134.05" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="bold">«executionEnvironment»</text>
+<text x="500.0" y="159.13" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="bold">CPython 3.12.16 · executor</text>
+<rect x="266" y="194" width="468" height="106" rx="0" fill="#ffffff" stroke="#254359" stroke-width="1.8"/>
+<text x="500.0" y="241.275" font-family="DejaVu Sans" text-anchor="middle" font-size="21" fill="#102b40" font-weight="normal">«artifact»</text>
+<text x="500.0" y="265.21500000000003" font-family="DejaVu Sans" text-anchor="middle" font-size="21" fill="#102b40" font-weight="normal">correr_ensaios.py</text>
+<rect x="44" y="467" width="570" height="407" rx="0" fill="#d7effb" stroke="#254359" stroke-width="1.8"/>
+<text x="329.0" y="501.04999999999995" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="bold">«executionEnvironment»</text>
+<text x="329.0" y="526.13" font-family="DejaVu Sans" text-anchor="middle" font-size="22" fill="#102b40" font-weight="bold">Processo CPython por comando</text>
+<rect x="67" y="563" width="524" height="106" rx="0" fill="#ffffff" stroke="#254359" stroke-width="1.8"/>
+<text x="329.0" y="610.275" font-family="DejaVu Sans" text-anchor="middle" font-size="21" fill="#102b40" font-weight="normal">«artifact»</text>
+<text x="329.0" y="634.215" font-family="DejaVu Sans" text-anchor="middle" font-size="21" fill="#102b40" font-weight="normal">cli.py e módulos da aplicação</text>
+<rect x="67" y="734" width="524" height="106" rx="0" fill="#ffffff" stroke="#254359" stroke-width="1.8"/>
+<text x="329.0" y="781.275" font-family="DejaVu Sans" text-anchor="middle" font-size="21" fill="#102b40" font-weight="normal">«artifact»</text>
+<text x="329.0" y="805.215" font-family="DejaVu Sans" text-anchor="middle" font-size="21" fill="#102b40" font-weight="normal">A2, LLM e ferramentas simuladas</text>
+<rect x="682" y="467" width="274" height="407" rx="0" fill="#eff5f8" stroke="#254359" stroke-width="1.8"/>
+<text x="819" y="511.935" font-family="DejaVu Sans" text-anchor="middle" font-size="23" fill="#102b40" font-weight="bold">Ficheiros locais</text>
+<rect x="702" y="563" width="235" height="106" rx="0" fill="#ffffff" stroke="#254359" stroke-width="1.8"/>
+<text x="819.5" y="610.275" font-family="DejaVu Sans" text-anchor="middle" font-size="21" fill="#102b40" font-weight="normal">«artifact»</text>
+<text x="819.5" y="634.215" font-family="DejaVu Sans" text-anchor="middle" font-size="21" fill="#102b40" font-weight="normal">ensaio.sqlite</text>
+<rect x="702" y="734" width="235" height="106" rx="0" fill="#ffffff" stroke="#254359" stroke-width="1.8"/>
+<text x="819.5" y="781.275" font-family="DejaVu Sans" text-anchor="middle" font-size="21" fill="#102b40" font-weight="normal">«artifact»</text>
+<text x="819.5" y="805.215" font-family="DejaVu Sans" text-anchor="middle" font-size="21" fill="#102b40" font-weight="normal">JSON, JSONL e TXT</text>
+<path d="M 357,300 L 357,433 L 643,433 L 643,585 L 591,585" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M 603.7255204954483,590.836191234009 L 591,585 L 603.7255204954483,579.163808765991" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="266.373046875" y="391.93" width="197.25390625" height="21.090000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="365" y="408.555" font-family="DejaVu Sans" text-anchor="middle" font-size="19" fill="#102b40" font-weight="normal">subprocesso e JSON</text>
+<path d="M 734,247 L 978,247 L 978,789 L 937,789" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M 949.7255204954483,794.836191234009 L 937,789 L 949.7255204954483,783.163808765991" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="770.54296875" y="392.93" width="114.9140625" height="21.090000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="828" y="409.555" font-family="DejaVu Sans" text-anchor="middle" font-size="19" fill="#102b40" font-weight="normal">exportação</text>
+<path d="M 591,612 L 702,612" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M 689.2744795045517,606.163808765991 L 702,612 L 689.2744795045517,617.836191234009" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="611.126953125" y="576.93" width="71.74609375" height="21.090000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="647" y="593.555" font-family="DejaVu Sans" text-anchor="middle" font-size="19" fill="#102b40" font-weight="normal">sqlite3</text>
+<path d="M 328,669 L 328,734" fill="none" stroke="#254359" stroke-width="2" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M 333.83619123400894,721.2744795045517 L 328,734 L 322.16380876599106,721.2744795045517" fill="none" stroke="#254359" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="398.55859375" y="690.93" width="64.8828125" height="21.090000000000003" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="431" y="707.555" font-family="DejaVu Sans" text-anchor="middle" font-size="19" fill="#102b40" font-weight="normal">«use»</text></svg>
