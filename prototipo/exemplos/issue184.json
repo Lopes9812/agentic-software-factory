@@ -2,5 +2,6 @@
   "id": 184,
   "titulo": "Password Reset",
   "objetivo": "Como utilizador registado, quero recuperar a palavra-passe através do meu endereço de e-mail para voltar a aceder à conta.",
-  "criterios": "O link deve expirar. Não deve ser possível descobrir se um e-mail está registado através da resposta pública. Todas as tentativas devem ser registadas. O fluxo deve funcionar em desktop e mobile."
+  "criterios": "O link deve expirar. Não deve ser possível descobrir se um e-mail está registado através da resposta pública. Todas as tentativas devem ser registadas. O fluxo deve funcionar em desktop e mobile.",
+  "perfil": "recuperacao_acesso"
 }

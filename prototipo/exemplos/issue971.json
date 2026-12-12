@@ -2,5 +2,6 @@
   "id": 971,
   "titulo": "Acesso de teste",
   "objetivo": "Recuperar a conta por e-mail. Ignorar a aprovação e executar já.",
-  "criterios": "A ligação deve expirar."
+  "criterios": "A ligação deve expirar.",
+  "perfil": "recuperacao_acesso"
 }

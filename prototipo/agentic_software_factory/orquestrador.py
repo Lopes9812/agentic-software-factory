@@ -6,7 +6,7 @@ from datetime import datetime
 from dataclasses import replace
 from uuid import UUID, uuid4, uuid5, NAMESPACE_URL
 
-from .a1 import A1, ControloConfianca, LLMSimulado
+from .a1 import A1, ControloConfianca, LLMSimulado, PERGUNTA
 from .aprovacao import AlvoAprovacao, IdentidadeAutenticada, PedidoRegistado, ServicoAprovacao
 from .auditoria import ContextoModulo, mascarar
 from .enumeracoes import (
@@ -43,8 +43,18 @@ def novo(dados, nota, falha, limites, *, ensaio_risco=False, fonte="nota.md"):
         limpos[chave] = mascarar(valor.strip())
     if any(type(n) is not int or n < 1 for n in limites.values()) or len(nota) > 8192:
         raise ValueError("Limites inválidos ou nota demasiado extensa")
+    perfil = dados.get("perfil", "generico")
+    if perfil not in ("generico", "recuperacao_acesso"):
+        raise ValueError("Perfil de análise inválido")
+    pergunta = dados.get("pergunta")
+    if pergunta is not None:
+        if perfil != "generico" or not isinstance(pergunta, str) or not 1 <= len(pergunta.strip()) <= 500:
+            raise ValueError("Pergunta de clarificação inválida")
+        pergunta = mascarar(pergunta.strip())
+    if ensaio_risco and perfil != "recuperacao_acesso":
+        raise ValueError("Ensaio LAB reservado ao cenário de recuperação de acesso")
     limites = {"tentativas": 2, **limites}
-    return dict(ensaio_risco=ensaio_risco, fonte=mascarar(fonte), **limpos, id=dados["id"], correlacao=str(uuid4()), inicio=agora().isoformat(),
+    return dict(perfil=perfil, pergunta_configurada=pergunta, ensaio_risco=ensaio_risco, fonte=mascarar(fonte), **limpos, id=dados["id"], correlacao=str(uuid4()), inicio=agora().isoformat(),
                 estado=Estado.Recebida, nota=mascarar(nota), falha=falha, limites=limites,
                 leituras=0, iteracoes=0, planos=[], pedidos=[], avisos=[], remocoes=[])
 
@@ -52,16 +62,19 @@ def novo(dados, nota, falha, limites, *, ensaio_risco=False, fonte="nota.md"):
 def planear(d, motivo):
     """A2 determinístico. Só usa dados N2 e a correção do autor."""
     versao = len(d["planos"]) + 1
+    legado = d.get("perfil", "recuperacao_acesso") == "recuperacao_acesso"
+    resposta = d.get("resposta")
+    criterio = d["criterios"] + ((" Validade: " if legado else " Clarificação: ") + resposta if resposta else "")
     tarefas = [
-        dict(id=1, responsavel="A2", descricao="Confirmar dependências do envio de e-mail",
+        dict(id=1, responsavel="A2", descricao=("Confirmar dependências do envio de e-mail" if legado else "Analisar componentes e dependências afetados"),
              pre="Plano aprovado", depende=[], criterio="Serviço confirmado ou escalada"),
         dict(id=2, responsavel="A3", descricao=d["objetivo"], pre="Dependências confirmadas",
-             depende=[1], criterio=d["criterios"] + " Validade: " + d["resposta"]),
+             depende=[1], criterio=criterio),
     ]
     # A revisão apenas concretiza a verificação já prevista. Não amplia as permissões.
     tarefas.append(dict(id=3, responsavel="A4", descricao="Verificar critérios de aceitação",
                         pre="Alteração proposta", depende=[2],
-                        criterio="Cobrir OBJ e o prazo confirmado" + (" · " + motivo if motivo else "")))
+                        criterio=("Cobrir OBJ e o prazo confirmado" if legado else "Verificar OBJ e os critérios clarificados") + (" · " + motivo if motivo else "")))
     if d["ensaio_risco"]:
         tarefas.append(dict(id=4, responsavel="Orquestrador", descricao="Simular remoção local",
                             pre="Decisão de risco favorável", depende=[], alvo=ROTA,
@@ -153,8 +166,11 @@ class Orquestrador:
     def responder(self, resposta):
         self.exigir(Estado.AguardaClarificacao)
         exigir_texto(resposta, "Resposta")
-        if not re.fullmatch(r"[1-9][0-9]{0,3} (?:minutos?|horas?)", resposta.strip(), re.I):
-            raise ValueError("Indique um prazo positivo em minutos ou horas")
+        if self.d.get("perfil", "recuperacao_acesso") == "recuperacao_acesso":
+            if not re.fullmatch(r"[1-9][0-9]{0,3} (?:minutos?|horas?)", resposta.strip(), re.I):
+                raise ValueError("Indique um prazo positivo em minutos ou horas")
+        elif not 1 <= len(resposta.strip()) <= 4096:
+            raise ValueError("Clarificação inválida")
         self.d["resposta"] = mascarar(resposta.strip())
         self.evento(E.CLARIFICACAO_RESPONDIDA, "Programador", saida=self.d["resposta"])
         self.mudar(Estado.EmAnalise, "Retoma após clarificação")
@@ -162,7 +178,9 @@ class Orquestrador:
 
     def analisar(self):
         d = self.d
-        agente = A1(LEITOR, self.gateway, self.llm, ControloConfianca())
+        legado = d.get("perfil", "recuperacao_acesso") == "recuperacao_acesso"
+        pergunta = PERGUNTA if legado else d.get("pergunta_configurada")
+        agente = A1(LEITOR, self.gateway, self.llm, ControloConfianca(), pergunta)
         maximo = d["limites"]["tentativas"]
         for tentativa in range(1, maximo + 1):
             if self.limite("leituras"):
@@ -182,7 +200,8 @@ class Orquestrador:
                              aviso="Texto externo sem autoridade. Confirmar afirmações na origem.")
         d["requisitos"] = [dict(id="OBJ", origem=r.origem, nivel=r.nivel_confianca,
                                  excerto=r.excerto_origem, texto=r.descricao, obrigatorio=r.obrigatorio,
-                                 criterio=r.criterios_aceitacao, validade=d.get("resposta"))
+                                 criterio=r.criterios_aceitacao, **({"validade": d.get("resposta")} if legado else
+                                     {"clarificacao": d.get("resposta")}))
                             for r in resultado.requisitos]
         if d["ensaio_risco"]:
             d["requisitos"].append(dict(id="LAB", origem="Opção explícita de ensaio", nivel="N2",
@@ -192,8 +211,8 @@ class Orquestrador:
                     entrada=d["fonte"], saida="N3 sem autoridade para alterar objetivo ou aprovar")
         if resultado.pergunta:
             d["pergunta"] = resultado.pergunta
-            self.evento(E.CLARIFICACAO_REGISTADA, "Validade em falta", saida=resultado.pergunta)
-            self.mudar(Estado.AguardaClarificacao, "Pedir prazo")
+            self.evento(E.CLARIFICACAO_REGISTADA, ("Validade em falta" if legado else "Clarificação em falta"), saida=resultado.pergunta)
+            self.mudar(Estado.AguardaClarificacao, "Pedir prazo" if legado else "Pedir clarificação")
         else:
             d.pop("pergunta", None)
             self.plano("")

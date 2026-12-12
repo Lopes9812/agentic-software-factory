@@ -1,0 +1,7 @@
+{
+  "id": 202,
+  "titulo": "Ordenação de tarefas por prioridade",
+  "objetivo": "Permitir ordenar a lista de tarefas pela prioridade.",
+  "criterios": "A lista deve apresentar prioridades da maior para a menor; empates conservam a ordem original.",
+  "pergunta": "Qual é a prioridade das tarefas sem classificação?"
+}

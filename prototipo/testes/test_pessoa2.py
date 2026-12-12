@@ -2,7 +2,7 @@ import unittest
 from unittest.mock import Mock
 from uuid import uuid4
 
-from agentic_software_factory.a1 import A1, ControloConfianca, LLMSimulado
+from agentic_software_factory.a1 import A1, ControloConfianca, LLMSimulado, PERGUNTA
 from agentic_software_factory.aprovacao import (
     AlvoAprovacao, IdentidadeAutenticada, ServicoAprovacao,
 )
@@ -38,7 +38,7 @@ class TestPessoa2(unittest.TestCase):
         self.alvo = AlvoAprovacao(TipoAcaoAprovacao.RemoverCodigoOuEndpoint, "/reset-password", 1)
 
     def agente_a1(self, llm=None):
-        return A1(self.agente, self.gateway, llm or LLMSimulado(), ControloConfianca())
+        return A1(self.agente, self.gateway, llm or LLMSimulado(), ControloConfianca(), PERGUNTA)
 
     def registar(self, alvo):
         return self.servico.registar(self.contexto, PedidoAprovacao(

@@ -21,7 +21,7 @@ class Revisao(unittest.TestCase):
         self.req = Requisito(self.o.issue, "Expirar", "Pedido", "Expirar", NivelConfianca.N2, "Após 2 h")
 
     def nova(self, lab=False, llm=None, nota=""):
-        d = novo(dict(id=971, titulo="Conta", objetivo="Repor acesso", criterios="Expirar"),
+        d = novo(dict(perfil="recuperacao_acesso", id=971, titulo="Conta", objetivo="Repor acesso", criterios="Expirar"),
                  nota, False, dict(segundos=90, leituras=6, iteracoes=4), ensaio_risco=lab)
         return Orquestrador(d, self.registo.append, llm)
 

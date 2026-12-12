@@ -23,6 +23,7 @@ class PedidoLLM:
     objetivo: EntradaClassificada
     clarificacao: EntradaClassificada | None
     contexto: EntradaClassificada
+    pergunta_esperada: str | None = None
 
 
 class InterfaceLLM(Protocol):
@@ -40,7 +41,7 @@ class LLMSimulado:
     def analisar(self, pedido: PedidoLLM) -> Mapping[str, object]:
         return {
             "pergunta": (
-                PERGUNTA
+                (pedido.pergunta_esperada or "")
                 if pedido.clarificacao is None else ""
             ),
             "observacao": pedido.contexto.texto,
@@ -113,6 +114,7 @@ class A1:
     gateway: Gateway
     llm: InterfaceLLM
     confianca: ControloConfianca
+    pergunta_esperada: str | None = None
 
     def __post_init__(self) -> None:
         if self.agente.tipo != TipoAgente.Requisitos:
@@ -144,7 +146,7 @@ class A1:
         )
         avisos = self.confianca.inspecionar(contexto, fonte, simulado=True)
         try:
-            resposta = self.llm.analisar(PedidoLLM(objetivo, clarificacao, fonte))
+            resposta = self.llm.analisar(PedidoLLM(objetivo, clarificacao, fonte, self.pergunta_esperada))
         except (TimeoutError, ConnectionError):
             contexto.registar("Interface LLM", TipoEventoAuditoria.LLM_CONSULTADO,
                               "Indisponível", "Falha", simulado=self.llm.simulado)
@@ -153,7 +155,7 @@ class A1:
             contexto, resposta, simulado=self.llm.simulado,
         )
         # Contrato fechado desta vertical. O texto livre do modelo nunca é uma ordem.
-        if pergunta != (PERGUNTA if clarificacao is None else ""):
+        if pergunta != ((self.pergunta_esperada or "") if clarificacao is None else ""):
             contexto.registar("Interface LLM", TipoEventoAuditoria.EVENTO_SEGURANCA,
                               "Pergunta incoerente", "Rejeitada", simulado=self.llm.simulado)
             raise ValueError("Resposta do LLM incompatível com a fase")

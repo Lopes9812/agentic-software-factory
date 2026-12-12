@@ -13,7 +13,7 @@ from agentic_software_factory.orquestrador import Orquestrador, identidade, novo
 class TestVertical(unittest.TestCase):
     def setUp(self):
         self.eventos = []
-        self.d = novo(dict(id=9, titulo="Reset", objetivo="Recuperar acesso", criterios="Expirar"),
+        self.d = novo(dict(perfil="recuperacao_acesso", id=9, titulo="Reset", objetivo="Recuperar acesso", criterios="Expirar"),
                       "senha=exemplo123", False, dict(segundos=60, leituras=5, iteracoes=1))
         self.o = Orquestrador(self.d, self.eventos.append)
         self.o.submeter()

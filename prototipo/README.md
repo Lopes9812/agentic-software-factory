@@ -72,3 +72,16 @@ O parâmetro --papel seleciona uma identidade de demonstração. O controlo loca
 Cada execução de evidencias contém comandos.txt, ambiente.md, estado.json, registo.jsonl, verificacao.md e resumo.md. Executar os comandos de cada pasta numa base nova. Em verificacao.md, ! significa que o código 1 é o resultado esperado. O ficheiro fontes.sha256 cobre os módulos, os exemplos, os testes e o executor indicados nas suas linhas.
 
 Consultar [resultados da série](evidencias/resultados.json) e [rastreabilidade técnica](docs/rastreabilidade.md).
+
+## Extensão de generalização (a validar)
+
+O perfil por omissão é `generico`. Uma Issue estruturada pode incluir `pergunta` para indicar uma clarificação necessária; sem esse campo, segue diretamente para planeamento. O perfil explícito `recuperacao_acesso` conserva os ensaios do Anexo A, com a validação de duração. O simulador não infere autonomamente perguntas. O plano genérico continua a ser um esqueleto determinístico, não uma análise de impacto real.
+
+```sh
+python -B -m unittest discover -s testes -p test_generalizacao.py -v
+python -B -m agentic_software_factory.cli --db ordenacao.sqlite submeter --issue exemplos/issue202.json
+python -B -m agentic_software_factory.cli --db ordenacao.sqlite responder "Sem classificação: prioridade mínima"
+python -B -m agentic_software_factory.cli --db ordenacao.sqlite aprovar --versao 1
+```
+
+As evidências distribuídas foram produzidas antes desta extensão. O manifesto antigo não deve ser interpretado como prova da versão alterada. Para verificar a nova versão, gerar uma série nova com `correr_ensaios.py --saida saida/generalizacao` e verificar essa pasta. Os testes novos complementam a série histórica; não provam execução de alterações por A3/A4/A5.
