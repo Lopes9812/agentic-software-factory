@@ -1,5 +1,0 @@
-Prazo indeterminado recusado AguardaClarificacao
-Risco sem decisão de plano recusado AguardaAprovacao []
-Salto para Sucesso recusado
-Rejeitado ainda obrigatório False
-Alteração sem tarefa sinalizada True
