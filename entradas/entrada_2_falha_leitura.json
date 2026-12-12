@@ -1,0 +1,9 @@
+{
+  "descricao": "Falha simulada para o ensaio T-02 (DA01-A, DE01-C): timeout na leitura inicial, antes de existir qualquer plano. Ajustar 'ferramenta' e 'alvo' à leitura inicial que a Pessoa 2 implementar.",
+  "ferramenta": "ler_ficheiro",
+  "alvo": "README.md",
+  "comportamento": "timeout",
+  "tentativas_totais": 2,
+  "aplica_a": "todas as tentativas",
+  "nota": "O timeout é simulado: a chamada devolve 'timeout' de imediato, sem esperar o tempo real."
+}
