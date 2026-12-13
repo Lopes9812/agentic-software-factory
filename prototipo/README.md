@@ -8,12 +8,11 @@ Abrir uma consola na pasta prototipo, já extraída do ZIP. Ambiente verificado 
 
 ~~~sh
 python -B -m unittest discover -s testes -v
-python -B verificar_evidencias.py
 python -B correr_ensaios.py --saida saida/repeticao01
 python -B verificar_evidencias.py saida/repeticao01
 ~~~
 
-O primeiro comando executa 38 testes de unidade, domínio e integração. O segundo verifica as fontes indicadas no manifesto e lê os resultados fornecidos. O terceiro cria uma pasta nova. Escolher um nome diferente a cada repetição ou omitir --saida para obter um nome automático. O quarto comando verifica a nova série, incluindo as correlações, as transições registadas, os pedidos e os efeitos. Os tempos e UUID variam.
+O primeiro comando executa 40 testes de unidade, domínio e integração, incluindo dois cenários de generalização. O segundo cria uma pasta nova. Escolher um nome diferente a cada repetição ou omitir --saida para obter um nome automático. O terceiro verifica as fontes e a nova série, incluindo as correlações, as transições registadas, os pedidos e os efeitos. Os registos originais na pasta evidencias são históricos e não têm o manifesto da extensão. Os tempos e UUID variam.
 
 São 16 execuções de 12 famílias, com 355 eventos e 194 verificações na série entregue. Os totais incluem verificações comuns a mais de um caso. Um cenário pode ter êxito como ensaio quando a Issue termina interrompida ou rejeitada. O leitor independente confere invariantes dos dados, sem importar a aplicação. O manifesto deteta diferenças nas fontes indicadas e não autentica a autoria dos ficheiros.
 
@@ -73,7 +72,7 @@ Cada execução de evidencias contém comandos.txt, ambiente.md, estado.json, re
 
 Consultar [resultados da série](evidencias/resultados.json) e [rastreabilidade técnica](docs/rastreabilidade.md).
 
-## Extensão de generalização (a validar)
+## Extensão de generalização
 
 O perfil por omissão é `generico`. Uma Issue estruturada pode incluir `pergunta` para indicar uma clarificação necessária; sem esse campo, segue diretamente para planeamento. O perfil explícito `recuperacao_acesso` conserva os ensaios do Anexo A, com a validação de duração. O simulador não infere autonomamente perguntas. O plano genérico continua a ser um esqueleto determinístico, não uma análise de impacto real.
 
@@ -85,3 +84,5 @@ python -B -m agentic_software_factory.cli --db ordenacao.sqlite aprovar --versao
 ```
 
 As evidências distribuídas foram produzidas antes desta extensão. O manifesto antigo não deve ser interpretado como prova da versão alterada. Para verificar a nova versão, gerar uma série nova com `correr_ensaios.py --saida saida/generalizacao` e verificar essa pasta. Os testes novos complementam a série histórica; não provam execução de alterações por A3/A4/A5.
+
+Validação local do commit a530738: CPython 3.13.5 e SQLite 3.46.1. Os 40 testes passaram. A repetição da série original (16 execuções) produziu 355 eventos e 194 verificações, confirmados pelo verificador independente. Os ficheiros de código modificados ensaiados correspondem aos blobs do commit. Os resultados novos completos são distribuídos na entrega complementar; para os reproduzir a partir desta branch, usar os comandos acima.
